@@ -1,0 +1,4 @@
+/bank/*
+  Access-Control-Allow-Origin: *
+/bank/manifest.json
+  Cache-Control: no-cache
