@@ -1,0 +1,6580 @@
+{
+ "schemaVersion": 2,
+ "release": "v2",
+ "generatedAt": "2026-12-30T15:14:03+00:00",
+ "source": {
+  "file": "file-01M95K1HY7P17FAXY4R3SZP7VF",
+  "revision": "filerevision-01MAW1PZVM8J99BHDVNMG5AQ9C",
+  "url": "https://files.instinct.com/myetbz6ti0hc-acadoxa-free-study-material-for-students"
+ },
+ "format": {
+  "wrapper": "z",
+  "encoding": "base64(deflate-raw)",
+  "languages": [
+   "hinglish",
+   "hi",
+   "en"
+  ],
+  "questionKeys": [
+   "id",
+   "topic",
+   "level",
+   "question",
+   "options",
+   "correct",
+   "explanation",
+   "fact?"
+  ]
+ },
+ "groupCount": 187,
+ "totalQuestions": 950105,
+ "groups": {
+  "bank-computer-awareness": {
+   "course": "bank",
+   "courseName": "Bank",
+   "courses": [
+    "bank"
+   ],
+   "subject": "Computer Awareness",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bank-computer-awareness/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 287904,
+      "sha256": "20919dd2e7f650185f8602680de48c7b7820105fd137b91b4440b95357306287"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bank-computer-awareness/hi/part-01.json",
+      "count": 5000,
+      "bytes": 310920,
+      "sha256": "14c382cd3e6e3d3ee9f59fbc84fec2d2e5bf9774061b6c7de11e0009699d3358"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bank-computer-awareness/en/part-01.json",
+      "count": 5000,
+      "bytes": 286436,
+      "sha256": "1d1d951b0d0e4478586afdaadb2dba620f5534b23cdff85f8034359b320bbfec"
+     }
+    ]
+   }
+  },
+  "bank-english": {
+   "course": "bank",
+   "courseName": "Bank",
+   "courses": [
+    "bank"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bank-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 377788,
+      "sha256": "7af03fcbbc7968d9bb95f5a5c2c2d0a5a65ccaceaaa611ca5aa105d92846a17b"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bank-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 404300,
+      "sha256": "cbcad57fc566fdc258576f3d33675f7ded2f3ef0fb88e05a3feaad529341f5c3"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bank-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 374172,
+      "sha256": "f89937e85e0fa0793585e9e4587f12375fb0fd5ba5cf013f39bd0780dcabb2c7"
+     }
+    ]
+   }
+  },
+  "bank-gk": {
+   "course": "bank",
+   "courseName": "Bank",
+   "courses": [
+    "bank"
+   ],
+   "subject": "Banking Awareness",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bank-gk/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 381792,
+      "sha256": "6d3543241e42a2e3072fb80ddec58aa586601982837af2d900335102ba8f93f2"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bank-gk/hi/part-01.json",
+      "count": 5000,
+      "bytes": 407556,
+      "sha256": "2581d9dd31cc965c4f1d3768534504d5a2335823fc1a6342f723a66742579a4e"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bank-gk/en/part-01.json",
+      "count": 5000,
+      "bytes": 381416,
+      "sha256": "637948797dd990ac12a1c0c4df6d9827c71342ba0cad2f72df431d65768122ec"
+     }
+    ]
+   }
+  },
+  "bank-hindi": {
+   "course": "bank",
+   "courseName": "Bank",
+   "courses": [
+    "bank"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bank-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 367520,
+      "sha256": "5549800d87c1f5865734ee87593d83f1f052e9933a5c43d25ca29e28a118036f"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bank-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 377500,
+      "sha256": "aaa3b1045bcd2ce3680cda954198bbdcc64ec76456690f5531f62c18447158ea"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bank-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 364176,
+      "sha256": "4ede7e596d23e4f52537f393f47d361275a9428005dfc9610867215164779be6"
+     }
+    ]
+   }
+  },
+  "bank-quant": {
+   "course": "bank",
+   "courseName": "Bank",
+   "courses": [
+    "bank"
+   ],
+   "subject": "Quant",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bank-quant/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 208324,
+      "sha256": "e4c38007480c5a66fd911b3f876347da0eb5f70bdcce77bbcb8de49052747a17"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bank-quant/hi/part-01.json",
+      "count": 5000,
+      "bytes": 192528,
+      "sha256": "d4db7888ea532d8d51e22dac7f4638ccd3b815dee3c3aa9542af351919ebcacc"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bank-quant/en/part-01.json",
+      "count": 5000,
+      "bytes": 186124,
+      "sha256": "47713fa6a6e514d9ec3d28c8fdb757702c550ee1d2968e467e76bd847af3d5bb"
+     }
+    ]
+   }
+  },
+  "bank-reasoning": {
+   "course": "bank",
+   "courseName": "Bank",
+   "courses": [
+    "bank"
+   ],
+   "subject": "Reasoning",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bank-reasoning/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 181708,
+      "sha256": "7df1ed847fecac70dfffd42d8e8d7ebe714567fede0d3b63a8caa0c078913fe3"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bank-reasoning/hi/part-01.json",
+      "count": 5000,
+      "bytes": 205760,
+      "sha256": "3bab1ea0509a53473594f487dd6e0661322517f59962cda6688430b18b5d806f"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bank-reasoning/en/part-01.json",
+      "count": 5000,
+      "bytes": 177236,
+      "sha256": "25c1883fbffabdf1eed6b1d0bc2e2351609c641b0eb13352313d3a85284148d7"
+     }
+    ]
+   }
+  },
+  "bpsc-bihar-special": {
+   "course": "bpsc",
+   "courseName": "BPSC",
+   "courses": [
+    "bpsc"
+   ],
+   "subject": "Bihar Special",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bpsc-bihar-special/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 276580,
+      "sha256": "fa79ceffcf2aa5e0d80ef3a1a4a189da639efb1db9079e79f45f55a11974da75"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bpsc-bihar-special/hi/part-01.json",
+      "count": 5000,
+      "bytes": 298464,
+      "sha256": "9757acd6f544cf05a6c596f050281b98f4ad6eef8025c43f9542d09561da5980"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bpsc-bihar-special/en/part-01.json",
+      "count": 5000,
+      "bytes": 274592,
+      "sha256": "2a8870e986cc5f13cf38343d1fc96c92bc2a96cde888cce01304758384b3616f"
+     }
+    ]
+   }
+  },
+  "bpsc-current-affairs": {
+   "course": "bpsc",
+   "courseName": "BPSC",
+   "courses": [
+    "bpsc"
+   ],
+   "subject": "Current Affairs",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bpsc-current-affairs/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 348888,
+      "sha256": "f46346d3168dce3a95aeca66392e7e6df1ec1ea51de75c66649d3f779740a4e0"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bpsc-current-affairs/hi/part-01.json",
+      "count": 5000,
+      "bytes": 370992,
+      "sha256": "1653304a99ef3f5916e4e83c81f1dee17539f4ad5a6f8d3f2046ea4c87e2137c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bpsc-current-affairs/en/part-01.json",
+      "count": 5000,
+      "bytes": 346900,
+      "sha256": "0639167d221dd07136a3ff43cba45d8c6f0d197475cd2b008faf549a0c735bdc"
+     }
+    ]
+   }
+  },
+  "bpsc-economics": {
+   "course": "bpsc",
+   "courseName": "BPSC",
+   "courses": [
+    "bpsc"
+   ],
+   "subject": "Economics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bpsc-economics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 494608,
+      "sha256": "bed943c4752b834f663c196f499693fff6013727207a4a7f8e4a09a9f50209e8"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bpsc-economics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 519568,
+      "sha256": "96cc7329fc25392fde77d89b1eb5a36dd5eeafef83ae112e768e5387effaf538"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bpsc-economics/en/part-01.json",
+      "count": 5000,
+      "bytes": 492212,
+      "sha256": "134b6a705fb8235554e44ce18a3ac92261112eacfbc2694056ac5560c93cf662"
+     }
+    ]
+   }
+  },
+  "bpsc-geography": {
+   "course": "bpsc",
+   "courseName": "BPSC",
+   "courses": [
+    "bpsc"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bpsc-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 550784,
+      "sha256": "1ecde5a40ca2cd5035bc783875a5f0e8d70c9e0ff2adbdc23a71ae2890ce4305"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bpsc-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 574244,
+      "sha256": "b8690fb14e5a55782a96431046033658b65116f47b7bd2dbb45dfd599e69f787"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bpsc-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 548504,
+      "sha256": "56d92b1fd49e92ba44d744b1e76199390923c591d58cb2eb664d9c769f00a7e2"
+     }
+    ]
+   }
+  },
+  "bpsc-history": {
+   "course": "bpsc",
+   "courseName": "BPSC",
+   "courses": [
+    "bpsc"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bpsc-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 341280,
+      "sha256": "00d137144b77106dd57d81ee1135ecc319bd649b477f500416891cffcee13dab"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bpsc-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 363528,
+      "sha256": "3a4c9d5bd3f64aa4ebc7ea0b6c1c6f9155191f4948c777d11dccf62933b2f597"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bpsc-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 339624,
+      "sha256": "6350ac893fd8bbf6da072997a2fd210d89b1b9420a11c1df4f51deae15a7a668"
+     }
+    ]
+   }
+  },
+  "bpsc-maths": {
+   "course": "bpsc",
+   "courseName": "BPSC",
+   "courses": [
+    "bpsc"
+   ],
+   "subject": "Maths",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bpsc-maths/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 214648,
+      "sha256": "f1e9c5c35184362a67bd675285b680498d1bf7242761f0bd3552107e35a1ba6d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bpsc-maths/hi/part-01.json",
+      "count": 5000,
+      "bytes": 198248,
+      "sha256": "2c6cd017deabce7962277ce933bf8d68e6fc271f107d0573cfd281cafa0b6236"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bpsc-maths/en/part-01.json",
+      "count": 5000,
+      "bytes": 191292,
+      "sha256": "115936523f898b4a7454f7a22b7605f8755800ad994130600071add1123abf62"
+     }
+    ]
+   }
+  },
+  "bpsc-polity": {
+   "course": "bpsc",
+   "courseName": "BPSC",
+   "courses": [
+    "bpsc"
+   ],
+   "subject": "Polity",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bpsc-polity/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 573764,
+      "sha256": "8be1f1d18221c46c9495210f47d3e6e7f6dfb8796ca90004bb5390c6f0faa1e6"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bpsc-polity/hi/part-01.json",
+      "count": 5000,
+      "bytes": 597540,
+      "sha256": "e5f1791565db196bdc7400ece7287629e998b0bb3617b6d6ea63c07ee7a38b63"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bpsc-polity/en/part-01.json",
+      "count": 5000,
+      "bytes": 570716,
+      "sha256": "1883310c989d220bd161ed930733390cc8327a4d559ea657f43d03ccb9b13944"
+     }
+    ]
+   }
+  },
+  "bpsc-reasoning": {
+   "course": "bpsc",
+   "courseName": "BPSC",
+   "courses": [
+    "bpsc"
+   ],
+   "subject": "Reasoning",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bpsc-reasoning/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 150812,
+      "sha256": "e9bd6b2026d31d5d11cf3320759d29b6fbd0845878f7c3e7d8e55a145c5c4748"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bpsc-reasoning/hi/part-01.json",
+      "count": 5000,
+      "bytes": 161624,
+      "sha256": "37eebbdacd582b5725e9538e92f4af9e506a87bca7ac0ccc2791687a33c85638"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bpsc-reasoning/en/part-01.json",
+      "count": 5000,
+      "bytes": 148856,
+      "sha256": "7bc528b5e9f28c27a5d99083b0c78a70c3b2a148e9220a8214c67cb50bf2ce13"
+     }
+    ]
+   }
+  },
+  "bpsc-science": {
+   "course": "bpsc",
+   "courseName": "BPSC",
+   "courses": [
+    "bpsc"
+   ],
+   "subject": "Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/bpsc-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 627224,
+      "sha256": "d062263faced6b0468bc10c82e97726d1de7164329be9978e318db6a986ae24a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/bpsc-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 651400,
+      "sha256": "9e07b7ea4279818c28f9dd4ff3fb36ac3c8a577b2b0777ab86c6c0071c427054"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/bpsc-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 624440,
+      "sha256": "ea31dd2fbbf23a1df6f2bfc540001c05720c63300491228ab55a2a243bd763cb"
+     }
+    ]
+   }
+  },
+  "c10-civics": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "Civics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-civics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 566048,
+      "sha256": "89e02f42ffdf8c5bcf325d08784529daa164f6db2ec2cf57e88effba0588640b"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-civics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 792872,
+      "sha256": "e1296f17fb73bfbe502e40d8df4072102011688df40e4b7018caf2bc697723fe"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-civics/en/part-01.json",
+      "count": 5000,
+      "bytes": 552764,
+      "sha256": "dcfca3cd3c5d779be50118e1024cece44407cfe88409d8cfa3e2247d53ea07d4"
+     }
+    ]
+   }
+  },
+  "c10-computer": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "Computer",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-computer/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 242640,
+      "sha256": "4fbffbc861286c8dc830864c31feedb8f40306107fa2549864828297c7b84b6e"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-computer/hi/part-01.json",
+      "count": 5000,
+      "bytes": 271304,
+      "sha256": "f85bd99b4925211f7ff08f3394d83887a42e49a1ea6cb79989b73d1eb5e59e3b"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-computer/en/part-01.json",
+      "count": 5000,
+      "bytes": 242940,
+      "sha256": "29a3c66a0c00e441cbb37014c3caf701a65d3d01b18294c37a9076b0c20c72fe"
+     }
+    ]
+   }
+  },
+  "c10-economics": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "Economics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-economics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 224724,
+      "sha256": "8cf3747a40b1afebd3d5a88c3e84535b2ecacf573b2b828df95d405e95fb471a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-economics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 243756,
+      "sha256": "72b2fe186afd2e10a4ad402b3ef8e9d639725af31125945cdb1d34c027072054"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-economics/en/part-01.json",
+      "count": 5000,
+      "bytes": 225120,
+      "sha256": "3e820ef0b93ee4387f752d01934d682fca30d4683b0845051301ac5c28ca6dd7"
+     }
+    ]
+   }
+  },
+  "c10-english": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 247708,
+      "sha256": "d48425fd2d950e09c72c5686d87c7019f4950623a7d93cf764634a536e99985a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 258584,
+      "sha256": "f9bb2743faf8ec90e1b42cd66464d6254173de5bfb13aee06664ee11ece6dffa"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 248180,
+      "sha256": "4ed49b5ac1c4546c23e3c07b246ea112f7cd7d7d27f9bddfca6d4958c72d4530"
+     }
+    ]
+   }
+  },
+  "c10-geography": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 623980,
+      "sha256": "7687aae6cfecb78b4bd548fb7206bda25bbed6ce58fb967d9f83db3ffdb4706c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 903420,
+      "sha256": "b19d6826fbb0fda7f9441e9719c253cf9e863b054ca6023ada9d9cc33bc64cbd"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 599676,
+      "sha256": "a9cfab28cb4040145c424b36acb5d327020ae2468c84220379c44b22a5c9d3ac"
+     }
+    ]
+   }
+  },
+  "c10-hindi": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 234908,
+      "sha256": "f747b9e789fe94558aee9e13378e4fed21f77635bb908a8c8b946293dbc54dfc"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 241404,
+      "sha256": "fd49055c7ad151a35101fedf8e5f563cee1d8ed8720a5d2fe47897364ba0299b"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 225180,
+      "sha256": "b551a524636923b31a4b51a2ed1c6230aba59ff8e7d596984fabd931fe7c9ac7"
+     }
+    ]
+   }
+  },
+  "c10-history": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 356380,
+      "sha256": "8a97c69ea11d14fd47f43aebd9f9934bce4ced0080e4cc3d1c3059b67845e1f8"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 525144,
+      "sha256": "a79094015ffff11e934603cf6d66d8c1de3ab40d4e1ab2370f91075800fb6f29"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 340788,
+      "sha256": "e547a4c892be42b4ecd16c64452b30188c23d452c2c534a1ed0e20231b57037a"
+     }
+    ]
+   }
+  },
+  "c10-maths": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "Maths",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-maths/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 185108,
+      "sha256": "e080a20fe5012aa51f447b45cd22af44e7f8319892b8467455fe60156efe1af4"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-maths/hi/part-01.json",
+      "count": 5000,
+      "bytes": 197700,
+      "sha256": "9a3393fe6af123139efc2198bd70a4a5fc6d2f0d23dccd8fd5f9a4b542e06caf"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-maths/en/part-01.json",
+      "count": 5000,
+      "bytes": 185760,
+      "sha256": "9c1ea857453be6760bffd039f34a604bbecdd970d24e42ba082a1d4b018a1fcb"
+     }
+    ]
+   }
+  },
+  "c10-sanskrit": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "Sanskrit",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-sanskrit/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 230592,
+      "sha256": "8496da95a4033b7e757505c016d51bb499ca6897c8d9a3bef2cb0b9e93f1552f"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-sanskrit/hi/part-01.json",
+      "count": 5000,
+      "bytes": 236720,
+      "sha256": "ec7e347c7b651091db6a39df96ac9665a125be118e38def44b3c7bf1050619ff"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-sanskrit/en/part-01.json",
+      "count": 5000,
+      "bytes": 202580,
+      "sha256": "9359256a7cddf5dcd643c3fa4e1a6d0186900105e0d7e623ad8daa686a96489a"
+     }
+    ]
+   }
+  },
+  "c10-science": {
+   "course": "c10",
+   "courseName": "Class 10",
+   "courses": [
+    "c10"
+   ],
+   "subject": "Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c10-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 263656,
+      "sha256": "a0665293182d60c490dec2a4e6267a798190d7e065e91381fb7bfe6d9df6b5f9"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c10-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 303704,
+      "sha256": "f9ecea5375490c104c8d15e4448693eba95f5f083ca53e7df6788a27d3bcef99"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c10-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 263860,
+      "sha256": "c265fcdb4d8abafb502d9c79db22929b8d6318f2951b8ab0fb629248438a9edd"
+     }
+    ]
+   }
+  },
+  "c11-accountancy": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Accountancy",
+   "questionCount": 5006,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-accountancy/hinglish/part-01.json",
+      "count": 5006,
+      "bytes": 188396,
+      "sha256": "bfa4bbf224ba4408b3493c4471536ae33b5149427a6b2c82925ff85e60d6575f"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-accountancy/hi/part-01.json",
+      "count": 5006,
+      "bytes": 200960,
+      "sha256": "a66e550ed5998ea7e97ec2b4338c3cf99a013da56f1b46a3caa3d51295c46547"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-accountancy/en/part-01.json",
+      "count": 5006,
+      "bytes": 190532,
+      "sha256": "033040da1021fe655ee4e86e01d180296b637f352e1dc1f9821e4092dacb23c2"
+     }
+    ]
+   }
+  },
+  "c11-applied-mathematics": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Applied Mathematics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-applied-mathematics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 192572,
+      "sha256": "65f1aabbb575cf7a76a4648b90e37a7f91ac0671834c0e1ea91adbdb16f5bd5b"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-applied-mathematics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 204516,
+      "sha256": "be2652bcb13a22efa423fd1c40374060b68535e19d9cde01802e45f7fed4f217"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-applied-mathematics/en/part-01.json",
+      "count": 5000,
+      "bytes": 194920,
+      "sha256": "02a7a6378e3f589e5a751c5d609f7956e64bd7ceeb615e477577d6974af08c65"
+     }
+    ]
+   }
+  },
+  "c11-bio-technology": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Bio Technology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-bio-technology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 306068,
+      "sha256": "17dc7bbf7ba0f98b8c74919a2a504905955000e1c725cb293941cbb1cf16e463"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-bio-technology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 331868,
+      "sha256": "82e48160850d35a8dc231f8966c56b3f25768e5cc0c750fb4ce1911a0d6b92fb"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-bio-technology/en/part-01.json",
+      "count": 5000,
+      "bytes": 303380,
+      "sha256": "533433ad6925cf3d82e0c80c0978a093fd644e3f08f7a0f28edc02853a819bca"
+     }
+    ]
+   }
+  },
+  "c11-biology": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Biology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-biology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 302972,
+      "sha256": "eb6f0bd5b11085c969459ab433905ff90d048edfbb113eb91c38549c4ba0691a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-biology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 317884,
+      "sha256": "b4af3931eda1ff7c0a2f88fcf439af2e19edbaca8880340baa31145ab868cd98"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-biology/en/part-01.json",
+      "count": 5000,
+      "bytes": 305156,
+      "sha256": "0103c446c6e6627cbbcc556c5d7376434d2dcc2a5f27efb5cccab0e0c89a93a8"
+     }
+    ]
+   }
+  },
+  "c11-business-studies": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Business Studies",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-business-studies/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 474392,
+      "sha256": "a50a9a96e8a739808106d3f97c650757d3203933f41f5ab9614e7e5edf44664d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-business-studies/hi/part-01.json",
+      "count": 5000,
+      "bytes": 495180,
+      "sha256": "46887a7586f14fe51b25df90aa57438c634a7e05b3cd6d1f1de910925e0edca7"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-business-studies/en/part-01.json",
+      "count": 5000,
+      "bytes": 470232,
+      "sha256": "0788c5a748f694dc0b0d1eb2039d69cd8c55f64fa614c5ba049a8ba0bc52b49a"
+     }
+    ]
+   }
+  },
+  "c11-chemistry": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Chemistry",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-chemistry/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 208136,
+      "sha256": "9c96a1cda84854712ee2ce6c817b3e548e581553bd7786482bf4d232edef9b70"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-chemistry/hi/part-01.json",
+      "count": 5000,
+      "bytes": 217916,
+      "sha256": "ae1c004e5d60b8de9f6f00892fdb6f1b13d4dfa40967e2ee8bd3a2ce16345b22"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-chemistry/en/part-01.json",
+      "count": 5000,
+      "bytes": 210908,
+      "sha256": "c3d1321db0583ce15e1040e02b3b81ab44f3448b7d8d12359c846c68bbd0faab"
+     }
+    ]
+   }
+  },
+  "c11-computer-science": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Computer Science",
+   "questionCount": 5008,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-computer-science/hinglish/part-01.json",
+      "count": 5008,
+      "bytes": 159876,
+      "sha256": "cead310d7c38f4003f13bb562c7b0b6fdaf81a73abb7a53aa2285a7cebfc2fe5"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-computer-science/hi/part-01.json",
+      "count": 5008,
+      "bytes": 164704,
+      "sha256": "fc0bc81171317e408d9024760b15560fec28328a8b13d6483ab3fdc314f5e23f"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-computer-science/en/part-01.json",
+      "count": 5008,
+      "bytes": 161228,
+      "sha256": "f55c898c76a978dc30ecee5841d0d02b9687fb97a67248bce73f60e3490ba69d"
+     }
+    ]
+   }
+  },
+  "c11-economics": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Economics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-economics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 437008,
+      "sha256": "8c60143f4f012d411f6a7edb1b2147818cd0537c793d67cb45d4a27140afde4b"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-economics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 463388,
+      "sha256": "d50fc53a17c328b48ea6396fc5c95896deacf07e153193ac57b015d2df395711"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-economics/en/part-01.json",
+      "count": 5000,
+      "bytes": 432224,
+      "sha256": "b35cf97b321b3de4026a0ff5a611a3cd0bd06c6a08556ff6610b2a71887be876"
+     }
+    ]
+   }
+  },
+  "c11-engineering-graphics": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Engineering Graphics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-engineering-graphics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 205348,
+      "sha256": "36b6fdb8f0e147bc567bbbbba150cfead43506ca695935f192e2043643132f4e"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-engineering-graphics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 217836,
+      "sha256": "8ff62d1e99356c9e47fcfb865d7346c410bf24eb75d74661da67ef4d7af6885d"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-engineering-graphics/en/part-01.json",
+      "count": 5000,
+      "bytes": 208204,
+      "sha256": "0f822583ef427c7dc9560f43fe966d0befad375ed1748de373264184a9880d81"
+     }
+    ]
+   }
+  },
+  "c11-english": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 266324,
+      "sha256": "3f5d887aeefc07fe33b70d31fb9176622ef2959a26cb139b3a1f1bedf6b47eb9"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 276904,
+      "sha256": "02263bbc7ec923515a95048116d1e7a535e99e0813249e271a25d2b91d991efc"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 271488,
+      "sha256": "afb142c2a9c0efd52f51d36966dee099fb4c401e7fca9240eab63e4681f6e3ea"
+     }
+    ]
+   }
+  },
+  "c11-entrepreneurship": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Entrepreneurship",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-entrepreneurship/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 457928,
+      "sha256": "3857920385f79f4e3d76907d28a5fe3322d1956c55ac552dd8edc0f7a657e3b3"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-entrepreneurship/hi/part-01.json",
+      "count": 5000,
+      "bytes": 480708,
+      "sha256": "373d7ff4dc19e581e246743859e97b4a9e6833ea883580c2373932290cc60354"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-entrepreneurship/en/part-01.json",
+      "count": 5000,
+      "bytes": 453976,
+      "sha256": "10c9587ada9023105389cb2075b5125446f7d1ad44174ce7895ab36a96d66c87"
+     }
+    ]
+   }
+  },
+  "c11-fine-arts": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Fine Arts",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-fine-arts/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 387276,
+      "sha256": "7077633a40910549bc381a1013c96297272e5592a11f5b0fa2e754acdc118eef"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-fine-arts/hi/part-01.json",
+      "count": 5000,
+      "bytes": 417536,
+      "sha256": "f0385147bade43260af770d568e6c0ed3389ec459599f2cb9d37a7e95771130c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-fine-arts/en/part-01.json",
+      "count": 5000,
+      "bytes": 382784,
+      "sha256": "c5367bc0b2cfbfb73b4f70190591df3733a966429c0e15ea8b3f7a86914c6fd9"
+     }
+    ]
+   }
+  },
+  "c11-geography": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 477008,
+      "sha256": "1db59bf8324202fdb280ac595e546462212118e1bd4f2a4f658941d67392a036"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 499068,
+      "sha256": "b634f002a02705ecc3bdc8599fa2b343ab09d3483163332ccf2359ce062fe2ef"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 473308,
+      "sha256": "9e77b9357e7c841cb1467e28e3a3ba08067d7378c2b3d8a4b73b26b966dbc83e"
+     }
+    ]
+   }
+  },
+  "c11-hindi": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 280168,
+      "sha256": "d58ac1144c2fe22333b111305b72555cf00099136dd8ebaaa83679ccd2c370da"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 286668,
+      "sha256": "9095b53e7d3dc2aa2654669df2a5502f1493aef94f3df10f2b1ee249d6a5adc8"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 283940,
+      "sha256": "049945e513431eb4e207b900115e8dfda6af4520d8ca04a38411f8c74fddf1af"
+     }
+    ]
+   }
+  },
+  "c11-history": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 491796,
+      "sha256": "e21e7292f57ae99146a75d3abf935baee629c5db4c25a8a6ef6bae55450a43cb"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 515444,
+      "sha256": "292e629523ffa4e7d9e4e1ecb90a1cea3e13646e34376a2c56a814d080d76ff7"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 487252,
+      "sha256": "8d9a31993eeac82d7c7b625f7fb2a8ad06bc720e625d423c690a1ef4baa7b333"
+     }
+    ]
+   }
+  },
+  "c11-home-science": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Home Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-home-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 463680,
+      "sha256": "f8074989592fcf6a9ef18ad80f7c59df47538728fb53d2d0db7fce62a5171c9d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-home-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 485856,
+      "sha256": "66bdf1996b6c634577e25f7a47474dbdcf428b32482acfb3892a8219b42e0b2e"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-home-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 459760,
+      "sha256": "870ee8987f68897e162959d5ea07d3ad49e5260da10b7d3c3399f1a8f38c42cf"
+     }
+    ]
+   }
+  },
+  "c11-informatics-practices": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Informatics Practices",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-informatics-practices/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 146340,
+      "sha256": "831d92d2da71828680e974190501d92f7090105718c5a9672b5e5a7df5f33cff"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-informatics-practices/hi/part-01.json",
+      "count": 5000,
+      "bytes": 152960,
+      "sha256": "cf57b56e752814c49d49c74742c926eaa55568bfef8e8fec2301a3429d443367"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-informatics-practices/en/part-01.json",
+      "count": 5000,
+      "bytes": 147868,
+      "sha256": "994ea1a34eb6e0ad45f7db61a9568686b4d1364fd0501d477164614c2417ea13"
+     }
+    ]
+   }
+  },
+  "c11-knowledge-tradition": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Knowledge Tradition",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-knowledge-tradition/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 414408,
+      "sha256": "cd12ba88aad7fcb9eeca892a007f224d462071a540dcdd2f7d2c86cceee0f62f"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-knowledge-tradition/hi/part-01.json",
+      "count": 5000,
+      "bytes": 442776,
+      "sha256": "db3d73e15ee74cc260298e261a6a813cc3572ad07848f362ab49a4b14893b04f"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-knowledge-tradition/en/part-01.json",
+      "count": 5000,
+      "bytes": 410428,
+      "sha256": "4d25a0de8b83102eddbb65ee7620afc9537f8226b48a5f46b2be23febfe26329"
+     }
+    ]
+   }
+  },
+  "c11-legal-studies": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Legal Studies",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-legal-studies/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 361344,
+      "sha256": "be7251498a376b9aa6fccdb6bcb403c511e9414978bc0485237d743466d26b2d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-legal-studies/hi/part-01.json",
+      "count": 5000,
+      "bytes": 382396,
+      "sha256": "bc0110121b11a17f0c78d0edb337396fb9263873dfa956ab427455c921549c33"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-legal-studies/en/part-01.json",
+      "count": 5000,
+      "bytes": 358576,
+      "sha256": "d0351bf5772ff4e44696af26c8ed8d3077bb76cb696a777755a110066c70fa80"
+     }
+    ]
+   }
+  },
+  "c11-maths": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Maths",
+   "questionCount": 5006,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-maths/hinglish/part-01.json",
+      "count": 5006,
+      "bytes": 168048,
+      "sha256": "097d752423fff5adc1fe18bb33cbba2e8b39829c006dec90f4355407e2d2b972"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-maths/hi/part-01.json",
+      "count": 5006,
+      "bytes": 173044,
+      "sha256": "21a7803b5e49b8513c20fbe634f063448c62334ae5708ec4e7cd8ac8f60e03eb"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-maths/en/part-01.json",
+      "count": 5006,
+      "bytes": 169468,
+      "sha256": "a4a5e25f012a4b2748f72e5fb2e907c6c4971a80dcf3cf086f9e45ace859b8e5"
+     }
+    ]
+   }
+  },
+  "c11-music-and-dance": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Music and Dance",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-music-and-dance/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 323044,
+      "sha256": "d1c8b6f5d96ebaf386aad3e4edf8fa74671592d815cd542ca084a0d6e4c40ce1"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-music-and-dance/hi/part-01.json",
+      "count": 5000,
+      "bytes": 351080,
+      "sha256": "ba849b78c8d8c3952f1ef58c18a0c47e00ee3386269742032a26e8c86cae9e45"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-music-and-dance/en/part-01.json",
+      "count": 5000,
+      "bytes": 319176,
+      "sha256": "9160fe3be048d882a61d774172e550e48220bcd40259eba9483d38aa855938f4"
+     }
+    ]
+   }
+  },
+  "c11-physical-education": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Physical Education",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-physical-education/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 409408,
+      "sha256": "eb43a5947d972e9651f133edd7e9e91f63a9881ef2d949b053b3a37ce044af27"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-physical-education/hi/part-01.json",
+      "count": 5000,
+      "bytes": 440664,
+      "sha256": "30f7bfb7cfe75b37b24b9de3b2269bd461289a4a3f1cea010182714fc34b2ee5"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-physical-education/en/part-01.json",
+      "count": 5000,
+      "bytes": 405496,
+      "sha256": "bb24fe31d5188c82a53f92de402130fab82dbde9069c19f14c8783e7964eef20"
+     }
+    ]
+   }
+  },
+  "c11-physics": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Physics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-physics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 206080,
+      "sha256": "74592d22f065f99bf7c98449a97fe38e72683c3b0180eea9ac01027ec529bc7a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-physics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 218608,
+      "sha256": "14583c3bbdc3a9a9974e3a8c9bae60e7ed0520a3af7b213d0b9815403d9639a7"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-physics/en/part-01.json",
+      "count": 5000,
+      "bytes": 211204,
+      "sha256": "37b7685f1ae7adb1edd9defe4a1d744e4b8d0679ae623b485daeaaf31b168971"
+     }
+    ]
+   }
+  },
+  "c11-political-science": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Political Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-political-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 516376,
+      "sha256": "f9d4c0529015e588db7a58464bb5b6aca7d4e2f3675b7cfec20208918d42a566"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-political-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 540272,
+      "sha256": "ee5355f745cdc6b25dd475f7c4cbaadbc425c243a6adcc3036cae38c1599683c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-political-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 511568,
+      "sha256": "7fa53cbf540d4ebd69f754110ff57f778d3e4b6f447fe1ae51f54e0f7ee4ea17"
+     }
+    ]
+   }
+  },
+  "c11-psychology": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Psychology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-psychology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 471204,
+      "sha256": "8d5e4864c9fec99e637a77dd3bd6564f87eba7231e4ba9e0beaf8cb00437d25d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-psychology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 493608,
+      "sha256": "9954d55bb02253e638ae17d30dfec5d92c02e50380f8779beed70ba021a15ed7"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-psychology/en/part-01.json",
+      "count": 5000,
+      "bytes": 467380,
+      "sha256": "6e604e247c8cd92fbf7e384de50976680d08e8fe7250d742ea4f966e3f4058d7"
+     }
+    ]
+   }
+  },
+  "c11-sanskrit": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Sanskrit",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-sanskrit/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 242280,
+      "sha256": "a199cd55f86d12b2e38a61876fca88cbd3fec4adea9f352e1140f204cc2050e1"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-sanskrit/hi/part-01.json",
+      "count": 5000,
+      "bytes": 262612,
+      "sha256": "bf6192f2861d27949ba9f984eeb7724ac78ebca595ad7aefd4fd6318e7c823ad"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-sanskrit/en/part-01.json",
+      "count": 5000,
+      "bytes": 238736,
+      "sha256": "385fc55874d3852fd1fa89747e591e1e6389a6398f3dc8b37df06bf5997b015f"
+     }
+    ]
+   }
+  },
+  "c11-sociology": {
+   "course": "c11",
+   "courseName": "Class 11",
+   "courses": [
+    "c11"
+   ],
+   "subject": "Sociology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c11-sociology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 478760,
+      "sha256": "879766eadcbfdc7849cf96587b104007c1e1e3bd5be64d00a8e48159b1c63dc1"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c11-sociology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 501344,
+      "sha256": "9fb60fade6c255770c84cb1091e9ca7b0f0131c1e53197bec3dca5a91211493a"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c11-sociology/en/part-01.json",
+      "count": 5000,
+      "bytes": 474772,
+      "sha256": "4bc58854df0ba7b3bf2212156b995e7f760e5a17023ec7ff4dc9b79b6326d1da"
+     }
+    ]
+   }
+  },
+  "c12-accountancy": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Accountancy",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-accountancy/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 313796,
+      "sha256": "a13b6885f92785de45b104603fe7d9a7410911effcbd5ff30d406d22d3e42d31"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-accountancy/hi/part-01.json",
+      "count": 5000,
+      "bytes": 331292,
+      "sha256": "fba5078408b1bdc73837a8bff763b8c22df98aaecb3f26522fec45a590dbf4e2"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-accountancy/en/part-01.json",
+      "count": 5000,
+      "bytes": 313028,
+      "sha256": "62a5e265caadbfb57b88ac151bc44f5c1951d060766e61b086b31d0764336532"
+     }
+    ]
+   }
+  },
+  "c12-applied-mathematics": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Applied Mathematics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-applied-mathematics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 205836,
+      "sha256": "ce3056a4d82c7e78d5842e40acbbd340ee97f97e2b53c1faac40b694168d7f21"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-applied-mathematics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 216768,
+      "sha256": "e4d3b4555e3f0d385afeeafc625824ce8391d4045e406d2cee21af79d6c2a3e7"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-applied-mathematics/en/part-01.json",
+      "count": 5000,
+      "bytes": 209048,
+      "sha256": "9ba7309c793484e61b1bb844d2f015846541c14e5a4ba2af5b8cf3d059cbe35b"
+     }
+    ]
+   }
+  },
+  "c12-bio-technology": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Bio Technology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-bio-technology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 337136,
+      "sha256": "201c82e259c0bb3a22ba6237270b6e4c916bd08cb3c0b99cd4f233d104f9d612"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-bio-technology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 362480,
+      "sha256": "3690ecb01925950cbdd55dfbf875d2642c0cc8ed1cb2758ca37affe595f348c1"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-bio-technology/en/part-01.json",
+      "count": 5000,
+      "bytes": 334928,
+      "sha256": "0338eb0399c599488722ebd44dcced040169655cef99cb4ed0bd15d2a17ebecb"
+     }
+    ]
+   }
+  },
+  "c12-biology": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Biology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-biology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 612672,
+      "sha256": "5f96f486f7f66c7cf3285367cdb5939daa4848c2917ffcd2642f6725cd01ae07"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-biology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 639992,
+      "sha256": "3e20348df6fb7d460456e9d525b6959dddf4999e961aa6bc18686355dd595518"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-biology/en/part-01.json",
+      "count": 5000,
+      "bytes": 608388,
+      "sha256": "18c96a90e4de0d15cb91d8d4a780beae70202015f84dde5e6c92b1b021901e7c"
+     }
+    ]
+   }
+  },
+  "c12-business-studies": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Business Studies",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-business-studies/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 457264,
+      "sha256": "d9660639b089e7cd17198f569f0575f2000ed8097ca094fb709c27fd32d8634f"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-business-studies/hi/part-01.json",
+      "count": 5000,
+      "bytes": 477068,
+      "sha256": "39651809e4e9b72bfb77565a36baee3fe3b6a9952ea90a3eb9b4a5697c861c98"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-business-studies/en/part-01.json",
+      "count": 5000,
+      "bytes": 455792,
+      "sha256": "b400e357c0cf96a17ac7e6df74aa9b03fa319b13c78a8607f94f5dafa1bc600b"
+     }
+    ]
+   }
+  },
+  "c12-chemistry": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Chemistry",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-chemistry/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 598412,
+      "sha256": "0a4e251b7e6e7f4632560163540283e4a6223d36ac8068bce9e528274b331f78"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-chemistry/hi/part-01.json",
+      "count": 5000,
+      "bytes": 627384,
+      "sha256": "8baf43233307c6bbbe4402437add7ebfcb674293116afd8a53c2c35452b94865"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-chemistry/en/part-01.json",
+      "count": 5000,
+      "bytes": 592844,
+      "sha256": "2000db46bfabeecac273a829fd5a138dc6d922cf2161186c4cb3c6999c4afb0d"
+     }
+    ]
+   }
+  },
+  "c12-computer-science": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Computer Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-computer-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 454468,
+      "sha256": "9c75c67d9e2743480454ea7f3b7e4efaab9f498781fe6e9d7a712fad618ca93b"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-computer-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 475976,
+      "sha256": "845b4744488dc1e85055c5148d103f39e6680426c9278eb52684bb559be9d425"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-computer-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 450080,
+      "sha256": "ad24324ee39eae82b0f344813af87cd9f3a90f2fe8b500817eb67bff0de6931d"
+     }
+    ]
+   }
+  },
+  "c12-economics": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Economics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-economics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 350556,
+      "sha256": "945d0a22937706f9c906b834e1ef765bfd6a1953854224fd3efaff46887c6dfe"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-economics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 368036,
+      "sha256": "3f588de5c71bbcfc4943bf6e1090150549b7f344dc203ac89196b2465346238f"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-economics/en/part-01.json",
+      "count": 5000,
+      "bytes": 350412,
+      "sha256": "79a0356c46528cc988c6d0ef64d824b51293ec6d2585bfcd2520a37e41470133"
+     }
+    ]
+   }
+  },
+  "c12-engineering-graphics": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Engineering Graphics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-engineering-graphics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 270424,
+      "sha256": "85f4c20499a04f717e651b7c1f0ae2257939c08d77d1dc0efc730a84efaa7326"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-engineering-graphics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 294088,
+      "sha256": "82629cfde4404142699d5ae90f540e1012ebb4a710461e69deea3bf61a9d9cf8"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-engineering-graphics/en/part-01.json",
+      "count": 5000,
+      "bytes": 267452,
+      "sha256": "72cca4fe9748ad1e5a8af4523e30b5969381739b8ee8afa2cd852164b6c03404"
+     }
+    ]
+   }
+  },
+  "c12-english": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 258600,
+      "sha256": "b0e1871381679d0d1e5a94892531313086ea0dd6e5ff10b3271fec577b63026a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 269384,
+      "sha256": "2d4bb1ad60f53a3c4f4625220c0808ea31ad67f371d1ac6f81c416eb74b3eb4c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 263688,
+      "sha256": "ad43591899019e33d362f847697956d6ec0154bcf33cf797930b8c8f5dc51682"
+     }
+    ]
+   }
+  },
+  "c12-entrepreneurship": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Entrepreneurship",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-entrepreneurship/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 448204,
+      "sha256": "659e1b0305c51be0245333e291ef87c427e6210ab89b7907ead7d16c0f854bbf"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-entrepreneurship/hi/part-01.json",
+      "count": 5000,
+      "bytes": 472344,
+      "sha256": "3f01fb65d743434f24d2c81f2590fb9a33dd84acb783b458b301d69370b78733"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-entrepreneurship/en/part-01.json",
+      "count": 5000,
+      "bytes": 443952,
+      "sha256": "fde666fb2ef1bdd8f53dfc5c39e8938da3664a6cdf5720e82a8fe67ef1466615"
+     }
+    ]
+   }
+  },
+  "c12-fine-arts": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Fine Arts",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-fine-arts/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 409564,
+      "sha256": "85e318d2257e401eccb777b3322395291910162fab3ea3ab6add194032d11327"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-fine-arts/hi/part-01.json",
+      "count": 5000,
+      "bytes": 438404,
+      "sha256": "66adb7ceb468b20ca83ba3b6a54c85ff434190da00d0e8b5f6523dc21a13521c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-fine-arts/en/part-01.json",
+      "count": 5000,
+      "bytes": 406408,
+      "sha256": "25047c31471075cfc6b915a9d8d26007dfb5db22d4eed2d04c67871ac71d064b"
+     }
+    ]
+   }
+  },
+  "c12-geography": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 513760,
+      "sha256": "89fbb658f0dc4485aa04d109297ee5e6f6b32fa4bdf44cade3d294b775c4efc1"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 535904,
+      "sha256": "8a57b661fe88df1d6406acf29fbb920f9cbd72b8880c9400b2fdb3b551fd30b5"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 509192,
+      "sha256": "3e47a2ed46e1c099719a1f62fe145912b60d3ef1986da73aaed2cba99f6362da"
+     }
+    ]
+   }
+  },
+  "c12-hindi": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 270400,
+      "sha256": "c511722c31772640e824439dbab59291d36955b04053fac195d4411e27b91f3b"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 280016,
+      "sha256": "653c66f3eba91566598ca38557bdc3d88a77694aa0182a48b8d565d41213256c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 276412,
+      "sha256": "cc2f540cd18afd184bbcacfc711fdd50947d930a7ebe87a69e02dd6977635a98"
+     }
+    ]
+   }
+  },
+  "c12-history": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 522876,
+      "sha256": "f3d52f9a560a6ebe7391cf1186b4615e86d6d0cdf503d0be17f439272dbf509b"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 549432,
+      "sha256": "d5eaa59f76bef6bf2a5eb893f3df52a9ee3b054407a4d32b756d363935c8aac9"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 521160,
+      "sha256": "82def68ed6177243e492d44991415173372b1cdcd623254c53b268687114e87b"
+     }
+    ]
+   }
+  },
+  "c12-home-science": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Home Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-home-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 499916,
+      "sha256": "6da545d7f74d56e56e777bafa15f10dd322e093635ef8df3e0f64cb3e0a23e3d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-home-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 522756,
+      "sha256": "d1f117298b4687fc1293a3fa3d4a3c47f9652b98d7f64bfc5bb4dcb79c16533b"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-home-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 496132,
+      "sha256": "0da7d1e71a8d6c59414ff0fc06f71be013262d37b1f1f837f247f220f941e3f7"
+     }
+    ]
+   }
+  },
+  "c12-informatics-practices": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Informatics Practices",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-informatics-practices/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 244952,
+      "sha256": "24bac1d973e0b64c66b6f01ba0bb8b2bb26c170476cfca8458525b4105c9807d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-informatics-practices/hi/part-01.json",
+      "count": 5000,
+      "bytes": 254748,
+      "sha256": "3d3cad432650da89105e11c52ea6ccba34f5940d90a31d97183559c97677f693"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-informatics-practices/en/part-01.json",
+      "count": 5000,
+      "bytes": 245560,
+      "sha256": "3296859211a26a1afec7c2dde0be0764f664b9c368fe9a78e4a9bbe7835327f4"
+     }
+    ]
+   }
+  },
+  "c12-knowledge-tradition": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Knowledge Tradition",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-knowledge-tradition/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 427664,
+      "sha256": "d8c7ff604066e9e11a5d7b1b7dfad163693413057d31bdfb221b993d52cd6756"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-knowledge-tradition/hi/part-01.json",
+      "count": 5000,
+      "bytes": 456048,
+      "sha256": "2bd4d590786894b307b35fa79993a0f7cdd4b73241efa702fd09238c248be381"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-knowledge-tradition/en/part-01.json",
+      "count": 5000,
+      "bytes": 424712,
+      "sha256": "9bf475501d64761853f38c9df0e75bf77537d07249aeca77176e4e1b98169909"
+     }
+    ]
+   }
+  },
+  "c12-legal-studies": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Legal Studies",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-legal-studies/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 368428,
+      "sha256": "ebe12b8e8dbe73cc870b6dfa14dbe5a481b2d6b519422b9dcfe710b54abe3f6f"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-legal-studies/hi/part-01.json",
+      "count": 5000,
+      "bytes": 390624,
+      "sha256": "a665db4bb017a14cc4fb11132a24ee5285bf1a128889517517581a64957186c5"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-legal-studies/en/part-01.json",
+      "count": 5000,
+      "bytes": 366732,
+      "sha256": "80809ab2ea21e518d88447ff99ecbf39411815d1412c8487219fc77c0c1db335"
+     }
+    ]
+   }
+  },
+  "c12-maths": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Maths",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-maths/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 388900,
+      "sha256": "f42e153eef396ee88542bfc304eb0d39908681ac2af80790cdd483f3dbb33ec0"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-maths/hi/part-01.json",
+      "count": 5000,
+      "bytes": 407556,
+      "sha256": "6897607392a9c1f34a8eccaa005c7b727268ce5778af5e913c097e207e51c0bd"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-maths/en/part-01.json",
+      "count": 5000,
+      "bytes": 387308,
+      "sha256": "2dce58861c05e5182b8f69a0805de385ba1e90630e6505aa8b827636173f50b5"
+     }
+    ]
+   }
+  },
+  "c12-music-and-dance": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Music and Dance",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-music-and-dance/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 339652,
+      "sha256": "b3f11deb516c2499aa716bdeabe4fbc838cebe825a27120296d1b35f954e376e"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-music-and-dance/hi/part-01.json",
+      "count": 5000,
+      "bytes": 365132,
+      "sha256": "90fc8166bca88e0df8e8a3e0da6d314fb076883d50a5c7699120effb41c6e514"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-music-and-dance/en/part-01.json",
+      "count": 5000,
+      "bytes": 336708,
+      "sha256": "09a8b38753fc2699000bd3d82e0b5d8ea48d5143fefa65f15eb8a4dc46ad386f"
+     }
+    ]
+   }
+  },
+  "c12-physical-education": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Physical Education",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-physical-education/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 421628,
+      "sha256": "497c0eb2c8a6b369a73fc62fd642c2cf4b65961ab32822790c467dc26ce60363"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-physical-education/hi/part-01.json",
+      "count": 5000,
+      "bytes": 450268,
+      "sha256": "cac6ea486cfde9fda3593ae2f28dc0cc7b992946fc3ddb19297f769e44181c03"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-physical-education/en/part-01.json",
+      "count": 5000,
+      "bytes": 418868,
+      "sha256": "282a7c8d3e9bb869752315ec145c33545f3002eb9ea00e7cbf27cb38790a6f4c"
+     }
+    ]
+   }
+  },
+  "c12-physics": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Physics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-physics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 493872,
+      "sha256": "bda6f10287dd5ffb7bd423560c2af87c3fba57358c55e6d376f761a967d09877"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-physics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 522684,
+      "sha256": "e84fa2e550a6df0987dd0143efca3aafae6496d1e5679d6b08f6f5b3fc3c9ae6"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-physics/en/part-01.json",
+      "count": 5000,
+      "bytes": 492516,
+      "sha256": "09f4a5feea5bbddb041480bff9f927a19a90dc211580e487d464697033b3fead"
+     }
+    ]
+   }
+  },
+  "c12-political-science": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Political Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-political-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 516260,
+      "sha256": "66d8f90243604163c686c3f74fd6b7f8a4cfb6e38cf0f3c8920b99fb0bf3147c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-political-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 540336,
+      "sha256": "88a8c44cccb86cbf42ef635e302512e968c7fd895d01b79e07ed6d2ca405d9bb"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-political-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 513048,
+      "sha256": "19697fe0c2786522339f8ed8b99ab5631eb30b46d4de4cbd303385d48fbee084"
+     }
+    ]
+   }
+  },
+  "c12-psychology": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Psychology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-psychology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 501560,
+      "sha256": "ba7b14b5188bb96a501362b7eb4647795b5573c14b48b5e65598ece24d91aeee"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-psychology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 525924,
+      "sha256": "71ef90f7afaf6b575e70ec7434e8af428e3d7b9cf7cf9d3c96cec5bcd9b75206"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-psychology/en/part-01.json",
+      "count": 5000,
+      "bytes": 497716,
+      "sha256": "d15d4efdd3258a5a16eadcf7756d00cbf86ca513a404d31ca1aa1b69e1523018"
+     }
+    ]
+   }
+  },
+  "c12-sanskrit": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Sanskrit",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-sanskrit/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 272008,
+      "sha256": "a1bbb4d053146c9d3ed4b737dcb0538907fad3acde021736cb2fa1e2edcbce4b"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-sanskrit/hi/part-01.json",
+      "count": 5000,
+      "bytes": 292316,
+      "sha256": "5fccc42a33ac6ed210de75b025cfbaa38613b6afbaeddb204ac9194deb79534f"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-sanskrit/en/part-01.json",
+      "count": 5000,
+      "bytes": 270016,
+      "sha256": "b7e166d8bb8db663c01d556b704c2f7fc817d08ee0913f288444b4e53f2c6145"
+     }
+    ]
+   }
+  },
+  "c12-sociology": {
+   "course": "c12",
+   "courseName": "Class 12",
+   "courses": [
+    "c12"
+   ],
+   "subject": "Sociology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c12-sociology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 505716,
+      "sha256": "fdc527dfab9a8d50d8e22145937c34acaf03ae125199cbaf5b8f676d9b0005e6"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c12-sociology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 529592,
+      "sha256": "3aed5e08ba78da7a7b8e1f6aeb44dc75573ecdd85e383b78acb11e861102dba1"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c12-sociology/en/part-01.json",
+      "count": 5000,
+      "bytes": 501572,
+      "sha256": "c236a3841fec00b2f3ca2240a5f59c28179394b3e2a003492a72f2093ed1fbbd"
+     }
+    ]
+   }
+  },
+  "c8-civics": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "Civics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-civics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 290112,
+      "sha256": "acae6ed808b728f81ef6bc7508913599a6aa502c2cb4d28207dccb0fd644e9e2"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-civics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 343700,
+      "sha256": "cb94d9f744d6e830b46efde71c91fe2523289f8c3cd84ba6d8e0ecdb61cdf784"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-civics/en/part-01.json",
+      "count": 5000,
+      "bytes": 280264,
+      "sha256": "6ab2111378a53bbe4d3e512885cc0c346d10204a6c80174babb1515105136ace"
+     }
+    ]
+   }
+  },
+  "c8-computer": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "Computer",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-computer/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 187136,
+      "sha256": "f8343f93c90e7cd72ea365eaf36a83154e1dc3559b5a91947fcf4acafa737210"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-computer/hi/part-01.json",
+      "count": 5000,
+      "bytes": 204820,
+      "sha256": "e76c2fd05575b8f89ae51da9ff604503d1b7d44cf85a7c134bc0cc2ae756ad52"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-computer/en/part-01.json",
+      "count": 5000,
+      "bytes": 186392,
+      "sha256": "05264eb9360ddbb3fab4ca5a96c200fa2fe6e17e61e79a10ed73243c88309c02"
+     }
+    ]
+   }
+  },
+  "c8-economics": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "Economics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-economics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 204004,
+      "sha256": "d7311436ba8711673f0332b405dc6852c87058e930e1150abaefb5ab1aa2f195"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-economics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 216820,
+      "sha256": "2a778462cb47ba9ad3400525fdf4613df2cd71e8d3da211cbd5421e680b93e2c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-economics/en/part-01.json",
+      "count": 5000,
+      "bytes": 201384,
+      "sha256": "c6184df92863a8bca0f502b35daa234a032220535498c6c09630ed92951337ea"
+     }
+    ]
+   }
+  },
+  "c8-english": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 179328,
+      "sha256": "499c55a6c6ea685cffef259aeea5598b5b7535ee41c1c3ef07f1e9d7f3e63ca2"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 185204,
+      "sha256": "abf21085e3f3161af125f8a612ca21472872fac76155125b91fb838327d505b7"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 180272,
+      "sha256": "df9d403e6a78f19e2b090fa6088b29d43ab68250554a5373f7309857dcffc92c"
+     }
+    ]
+   }
+  },
+  "c8-geography": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 225392,
+      "sha256": "23b7566a9ec2a203db35c69761955766749d673a3db548e502efbac65cac2a8c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 255688,
+      "sha256": "7d34bbd3aa45351a2140948252082516a32ebbb128d116be2ed0d6b0911556f2"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 227128,
+      "sha256": "2920e3c6c6a3088ee9757c201907c1a4645c61e3e23ced3ccd52155a22c6b531"
+     }
+    ]
+   }
+  },
+  "c8-hindi": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "Hindi",
+   "questionCount": 10000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-hindi/hinglish/part-01.json",
+      "count": 10000,
+      "bytes": 531920,
+      "sha256": "996f785c8d5707e603adb3ad03b0ee9fcd6405a3d96868fe80b3512fbed3dd23"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-hindi/hi/part-01.json",
+      "count": 10000,
+      "bytes": 545296,
+      "sha256": "29b8e72ef35ea882174defa89c226c9355d3b8512bd36be84005d8d145dd6381"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-hindi/en/part-01.json",
+      "count": 10000,
+      "bytes": 534948,
+      "sha256": "c88b575456744365ea195fb6c97c2023ec9009191aa6add4f16f6a35a63d6eab"
+     }
+    ]
+   }
+  },
+  "c8-history": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 313076,
+      "sha256": "419b36694f9e91615d738715ae36b6405cb86a4670764ac9e2fe0ed7e3e1e198"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 348188,
+      "sha256": "7ed8f5d543dc1fee80a4e509ce7fe36e0f3be1193bcc5136c9d4f3dddd116161"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 272096,
+      "sha256": "2585b5ab5d20b844e9eb50cd44654c7dfebb84ff132ede09bd84805034df804b"
+     }
+    ]
+   }
+  },
+  "c8-maths": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "Maths",
+   "questionCount": 10000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-maths/hinglish/part-01.json",
+      "count": 10000,
+      "bytes": 449804,
+      "sha256": "2cfbf46433907ecc1afe581a6241da7a88e2969ca018728776fe8f0189bc4c3c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-maths/hi/part-01.json",
+      "count": 10000,
+      "bytes": 484924,
+      "sha256": "10a1531e7d708e752f3068896c4b06cc833041c44efee9148d11b328b68a298d"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-maths/en/part-01.json",
+      "count": 10000,
+      "bytes": 446368,
+      "sha256": "843d9945bd7c90e73992aceb01c1f8be8bcc80cb6ab729a0cad58be6f6f3ef50"
+     }
+    ]
+   }
+  },
+  "c8-sanskrit": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "Sanskrit",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-sanskrit/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 192444,
+      "sha256": "31dd0d6635baa515c96586f96298e52733d86045158f8c0addb9b1bec78b4f79"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-sanskrit/hi/part-01.json",
+      "count": 5000,
+      "bytes": 199460,
+      "sha256": "34771ef6aadda83a74d1f24efa5214a3efc5247f472708ed71cdfc89bcbeb6c2"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-sanskrit/en/part-01.json",
+      "count": 5000,
+      "bytes": 189412,
+      "sha256": "6f406e2a716d4bdb2976d32809e2b405196f5029a1348857bb36eedebf07a85a"
+     }
+    ]
+   }
+  },
+  "c8-science": {
+   "course": "c8",
+   "courseName": "Class 8",
+   "courses": [
+    "c8"
+   ],
+   "subject": "Science",
+   "questionCount": 10079,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c8-science/hinglish/part-01.json",
+      "count": 10079,
+      "bytes": 533632,
+      "sha256": "9931955e0c6f843b85421ec47903ef80fe1ecdd64a272cb4026ed4477561d05c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c8-science/hi/part-01.json",
+      "count": 10079,
+      "bytes": 595192,
+      "sha256": "c37978fe3ae895048fe59752eeb6060654737bcddc54f660f0a866d4c5695516"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c8-science/en/part-01.json",
+      "count": 10079,
+      "bytes": 538660,
+      "sha256": "2f53b3ced39194a02bc4af30e35b52e1f41d60bb6aa7ee2b84c59817fefaf482"
+     }
+    ]
+   }
+  },
+  "c9-civics": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "Civics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-civics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 692260,
+      "sha256": "195b06acf1e44d1be7244f6f77c25873786b616a8199788df0933c2836da89b2"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-civics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 921072,
+      "sha256": "8795155acfa52fa59a798c45f0060bbb25725dabb96cd18ca8475a1d5ecb7ef3"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-civics/en/part-01.json",
+      "count": 5000,
+      "bytes": 666756,
+      "sha256": "55a7d80b59a63fd49108e54bb7e53d7f152a4560746e9673b420e1ec0491184f"
+     }
+    ]
+   }
+  },
+  "c9-computer": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "Computer",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-computer/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 390536,
+      "sha256": "53ea9ede646ccb785e504def98f30fb788a0e630fb163e1267c103369bc59ac2"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-computer/hi/part-01.json",
+      "count": 5000,
+      "bytes": 531420,
+      "sha256": "b8272b1e31520d3ea923a98c7dc87cb9e33fba1b977fbde3a3690a303d37b323"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-computer/en/part-01.json",
+      "count": 5000,
+      "bytes": 388460,
+      "sha256": "c340a723bd24631ef434d9bf0d85381fb341b10efc009933dd717ea6b8034c18"
+     }
+    ]
+   }
+  },
+  "c9-economics": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "Economics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-economics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 722040,
+      "sha256": "51304b35aad16dd5d6df00b82a7ef76831c0f2127fbc41e866c41611868f7546"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-economics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 980988,
+      "sha256": "497b37f15fd0ec870fe5ba16a5b712d366791a9941f545a68ff0ccc627526cb7"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-economics/en/part-01.json",
+      "count": 5000,
+      "bytes": 687832,
+      "sha256": "8a765a7bfc03d5235d168f23df1567bfd060ac25f498e95010db62ea3d8df895"
+     }
+    ]
+   }
+  },
+  "c9-english": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 271636,
+      "sha256": "beade27a2c08058fef535765286bb5c6fb44a7ce00f079c6d91f0d8eaecedf1e"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 282024,
+      "sha256": "19baf5b1e5299ccbeccddd4a927c5de5235d6cda615bc65aa9b7d3ebf0cf3eb8"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 276952,
+      "sha256": "5f8ef809e14f1bc2a40150830c2c92b59576cd12407a0504f818cd365a580feb"
+     }
+    ]
+   }
+  },
+  "c9-geography": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 334100,
+      "sha256": "0088166ab8ffa0b7bf7bff701b78de085cdb5d7c27f48b84fe7d5c9e8a366055"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 411612,
+      "sha256": "74a2c72462ea199e5730db642c8433477bb098e1cf4ba51c0fcf5447b811708e"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 319748,
+      "sha256": "59fab84a1bd2568ab44a206cbf64c0b09b264946218e927171f251b3648aea00"
+     }
+    ]
+   }
+  },
+  "c9-hindi": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 258008,
+      "sha256": "a7a361c817ec6a71fa0ea6450286e602672ae80475738cc198a2ddd826348b8c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 265948,
+      "sha256": "13e0e8ea48f9d52b5e647cbe132550a7bfdf9cc52206cafb91e9233cf3199b37"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 254076,
+      "sha256": "85f1282e8598bd136c3e93baadee4f962cf7727f2bce02089f522a89ca4f0b0a"
+     }
+    ]
+   }
+  },
+  "c9-history": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 462260,
+      "sha256": "589f049ca0c3a03cee1b12d53b270c1b02e3c0dea5c815b7eeb0b6016d631cef"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 601884,
+      "sha256": "ef6a406c09da48154cf77a58f856566e63ab99193d5ad03080d2650ef5673416"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 436472,
+      "sha256": "d7e81022b57f237020b82b9d1fbbc4e2b5927d5ecabb36acececa664096884c9"
+     }
+    ]
+   }
+  },
+  "c9-maths": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "Maths",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-maths/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 204144,
+      "sha256": "41cb8748fc0ce0405bae80916967ad0ed4fa453930e51a2e9d1153592b8e1398"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-maths/hi/part-01.json",
+      "count": 5000,
+      "bytes": 216568,
+      "sha256": "4891d3b69d22aa47cc14f42aa95626a812c7e331c937a225f2e7ad3cb900ea89"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-maths/en/part-01.json",
+      "count": 5000,
+      "bytes": 202564,
+      "sha256": "e60ed5869d12ee4388bb131db9c9b72c68c10de4427169134c5669b9fbf9fe5b"
+     }
+    ]
+   }
+  },
+  "c9-sanskrit": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "Sanskrit",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-sanskrit/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 233824,
+      "sha256": "7a40517286c3eef70ed842779be8b765248b6f75a562751928f83010510daabb"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-sanskrit/hi/part-01.json",
+      "count": 5000,
+      "bytes": 240720,
+      "sha256": "facab59ce23dfac203f6a9c93ba3e3b0c4adab735d761c7b5d0f4b1e339b66d2"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-sanskrit/en/part-01.json",
+      "count": 5000,
+      "bytes": 205652,
+      "sha256": "2069ac0ac6112c48ed4607df26443b296bfdf4b7372617fe31a0aeb145e3a6c2"
+     }
+    ]
+   }
+  },
+  "c9-science": {
+   "course": "c9",
+   "courseName": "Class 9",
+   "courses": [
+    "c9"
+   ],
+   "subject": "Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/c9-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 295244,
+      "sha256": "84819552ed6c608056efb01a850f47e5a570629f7ef1f5b7c3296bbd6eb9f765"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/c9-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 355436,
+      "sha256": "e35e7f0cce10b279c505f62a3e12aad3192f75de81696458876fd8492c73d866"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/c9-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 285788,
+      "sha256": "2decfaacc22e907c10b8b825cfe973805b8874b853e157ac57a0ae3246bc4115"
+     }
+    ]
+   }
+  },
+  "computer-awareness-mba-llb": {
+   "course": "mba",
+   "courseName": "MBA",
+   "courses": [
+    "mba",
+    "llb"
+   ],
+   "subject": "Computer Awareness",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/computer-awareness-mba-llb/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 300020,
+      "sha256": "9b14bd270a9d0fb0ccfe25a58e68bac60ea85f0d07e2fad2cbd30d4e1172f527"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/computer-awareness-mba-llb/hi/part-01.json",
+      "count": 5000,
+      "bytes": 322756,
+      "sha256": "544071aacdc661ed75b3ee1cf671d4655f226904a680baf8d43511a3ceb80ed3"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/computer-awareness-mba-llb/en/part-01.json",
+      "count": 5000,
+      "bytes": 297616,
+      "sha256": "7379054104caf30588fc16c6b633d937bc64d7aa585b9ef435f4c6417067768c"
+     }
+    ]
+   }
+  },
+  "cuet-accountancy": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Accountancy",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-accountancy/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 427584,
+      "sha256": "8e9a7e7b6b7b0982af4eabfb25d59880eb84be3c7d0c0f777f419e2aefe11c25"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-accountancy/hi/part-01.json",
+      "count": 5000,
+      "bytes": 452552,
+      "sha256": "2042f7a4c206d5bdf28171b582dfbbe311b945979998747d2baafe726c3d8c83"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-accountancy/en/part-01.json",
+      "count": 5000,
+      "bytes": 425020,
+      "sha256": "54c26150ada131225da4820bde966d46d2187b557343742265b60a35d2732a7a"
+     }
+    ]
+   }
+  },
+  "cuet-agriculture": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Agriculture",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-agriculture/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 388344,
+      "sha256": "0ef6e7dd4e91d0613e79849b3a13c0a379271e1315205e4c4ddaafd2cf7b936f"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-agriculture/hi/part-01.json",
+      "count": 5000,
+      "bytes": 416104,
+      "sha256": "c2ee08f3b2e7ac2e750a4047a299a86ecdd1a57a7f0a1e1a1852becf470b3463"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-agriculture/en/part-01.json",
+      "count": 5000,
+      "bytes": 384960,
+      "sha256": "9f1c92479fb4ff679ce26e0ab69d8a27780becf51dde8f07b43fdad914293a88"
+     }
+    ]
+   }
+  },
+  "cuet-anthropology": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Anthropology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-anthropology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 420200,
+      "sha256": "5044c0aec057e1aac67a8d8f6ff095de79332964c595765612852a301e360701"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-anthropology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 447908,
+      "sha256": "f9058f3adec80b738cc0cdaf2d3b4b65cb255ae31606222e5aeca24304741309"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-anthropology/en/part-01.json",
+      "count": 5000,
+      "bytes": 416920,
+      "sha256": "9b35587b100689937df4a9e0a03eb7bcf44e386be3a5ad045278ebef7e3f5373"
+     }
+    ]
+   }
+  },
+  "cuet-biology": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Biology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-biology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 588112,
+      "sha256": "21494114eb68833a1d3f3184e4ab64eadda67638f4390feb1617d4f8798dd3c0"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-biology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 616412,
+      "sha256": "979cbe973b5a947f4fb2fb1ad1e2020e2899ecff4e15fd1cc0ab57ab6ca16b83"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-biology/en/part-01.json",
+      "count": 5000,
+      "bytes": 584892,
+      "sha256": "92186aeb7ec74d9c8342dae4365dfc072bc8539ca2fbbabd6a6e27ee802b910f"
+     }
+    ]
+   }
+  },
+  "cuet-business-studies": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Business Studies",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-business-studies/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 533196,
+      "sha256": "2109f0d684433b2e336e77ccd15e88d298d509f4b222d856e7f6d68bf4f56dc0"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-business-studies/hi/part-01.json",
+      "count": 5000,
+      "bytes": 556096,
+      "sha256": "e36230cc5a7e54eca3f45859efaf7deb1cd3202b2572b89a505c18ab129b2b41"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-business-studies/en/part-01.json",
+      "count": 5000,
+      "bytes": 531228,
+      "sha256": "a95bdfc5e427876138b5cc927731e69a598bc898db92fe38ba43b17ed435521b"
+     }
+    ]
+   }
+  },
+  "cuet-chemistry": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Chemistry",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-chemistry/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 594500,
+      "sha256": "a647a5a56d1c7aa23ca8e1cb54bc79680ad2ad829545354c6e31a17ccd4f5b45"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-chemistry/hi/part-01.json",
+      "count": 5000,
+      "bytes": 622436,
+      "sha256": "aa19db093aee754f05fcd82b6e623303e0af5a4aa367f9a7d8103515c75116f8"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-chemistry/en/part-01.json",
+      "count": 5000,
+      "bytes": 591688,
+      "sha256": "f3c85b26c0e405b2573e3e9f85e0e3e6a9f3b274a79ed58b8991a80b30de38b3"
+     }
+    ]
+   }
+  },
+  "cuet-computer-science": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Computer Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-computer-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 449584,
+      "sha256": "fa78a8dc1b53dda7408ec4635eacd7d7260bb4ba7741191b038b7b20e9a49861"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-computer-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 472124,
+      "sha256": "ccd8ad53fd6af117e1c1656d220bdb59e4119d5b67dbde8c146d90d79057c446"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-computer-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 446656,
+      "sha256": "1b706edfc33777754bc682e0e994a2de7d00db875c36f5743ba00d6987a3844f"
+     }
+    ]
+   }
+  },
+  "cuet-economics": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Economics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-economics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 490896,
+      "sha256": "01c7b67311529d63f515f1308326172bce86e9218b2aa25fb90b6bff46dae4d9"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-economics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 513836,
+      "sha256": "cbf344b5b0e8fa3ffdf49b2c756098c2f1448d7717af8cf1db9df5ecd406cb2b"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-economics/en/part-01.json",
+      "count": 5000,
+      "bytes": 488752,
+      "sha256": "4e1ccf067bbb15196e7830f3ab4381c27ba91971619d59d1c5eb5b0d4a6c5b64"
+     }
+    ]
+   }
+  },
+  "cuet-english": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 353828,
+      "sha256": "780e70d6920f2cf6d7f8ad21e4a657504fced768f24d25e618cc2228de6e1f84"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 369716,
+      "sha256": "5e0d578cfd38fbf734001669ce14d7d777e969308729e05f6065a0dfb61f5e21"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 351120,
+      "sha256": "02cb18812a92ce811544ef110e37599206fbd0b4af2cecff0fff65cfced493e0"
+     }
+    ]
+   }
+  },
+  "cuet-environmental-science": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Environmental Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-environmental-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 635520,
+      "sha256": "7c2302db9232ab9ba6fcc679d1206cf23e2bbe70e3902a706c19d48b0147cf39"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-environmental-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 657164,
+      "sha256": "e0125ecac0abea02cb6effc4ea00e2a03ef78d604be5be74bc6881e521fd5a9a"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-environmental-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 633052,
+      "sha256": "1d750df9e4ecb682afb34a4894934c48c33b74f1d7e0608710d369c8b4c15ff1"
+     }
+    ]
+   }
+  },
+  "cuet-fine-arts": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Fine Arts",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-fine-arts/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 403860,
+      "sha256": "ab4984cd4dfd192140d469d643ffeca16a71c0fb5da1b86ba6a5b2b3ba1b5e1e"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-fine-arts/hi/part-01.json",
+      "count": 5000,
+      "bytes": 431988,
+      "sha256": "a461d5881c7750140a9248e005a10d4709e9d263173265ab3e5b59eb35493b34"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-fine-arts/en/part-01.json",
+      "count": 5000,
+      "bytes": 400368,
+      "sha256": "eceff74a97a8bcf49c13f7c0845db1d7b2d6d47f3fe59ea2adf5cea02be80481"
+     }
+    ]
+   }
+  },
+  "cuet-gat": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "General Aptitude Test",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-gat/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 206684,
+      "sha256": "6bd03d000423e35e3432e194ffaa97e72cec88fa9ff027889b079852a88b5dc1"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-gat/hi/part-01.json",
+      "count": 5000,
+      "bytes": 205104,
+      "sha256": "49327be7551ecd90f2b5a6ba85dd9c0b98207cb883e082ef4b5a54ebf2c55d57"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-gat/en/part-01.json",
+      "count": 5000,
+      "bytes": 202448,
+      "sha256": "b31b6825d1c0ae587727554366822a7f6b6c9a1687336b1b7a2021d0ba0947d8"
+     }
+    ]
+   }
+  },
+  "cuet-geography": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 543384,
+      "sha256": "5a91be904f372fea01391bfb16826bb81737d5031f005e6d80cc5ceb294c7088"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 564288,
+      "sha256": "91d3aca07eeb190dd8222699f4ff880f4e3a438e8732ccef48543595e120dc3c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 540768,
+      "sha256": "6a979176abad9f33417339003fb3d66132b0cfeaeb9d81d9ba01ffd48b27899f"
+     }
+    ]
+   }
+  },
+  "cuet-hindi": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 330056,
+      "sha256": "d2610b4391405ad94d6920e27d858d2afbb3da41936ca807aca7d146c29cc8fc"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 339472,
+      "sha256": "d0383200dcdd66103f211cdf5cdcdf742f26679a649b265653dcc2d3ac3e9820"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 326776,
+      "sha256": "2492d3bca5a1c3985a31b78ce85e72d017424dc087dfad3010714603c4ffc045"
+     }
+    ]
+   }
+  },
+  "cuet-history": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 583036,
+      "sha256": "8d1bd0c17923974b1bb6f8480a8fd610fafe63d43a8048b0f9008dde8815036d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 606108,
+      "sha256": "4cb2cd25397bbe3031c280bf60957e024159b48f54821c92de07bc7b9c182fb0"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 578012,
+      "sha256": "e735ede4a4afc8c3543b9e7dc00254cb40d53d850258e9373860a5b6c918f79d"
+     }
+    ]
+   }
+  },
+  "cuet-home-science": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Home Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-home-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 521688,
+      "sha256": "6b0036e77f1f3a7f43f4faf80fd6479989ffcb0d8da76c01136dc089ec1446d4"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-home-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 543852,
+      "sha256": "3788c0cce5a9aef83e627a4cbdbba253b4e882578e150bafca39c29ab7f3d2b2"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-home-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 519360,
+      "sha256": "39282fe02d6059538a0d87d9e9a7854bdd3909dcde4d7cf2ab7d38fa2aa522a0"
+     }
+    ]
+   }
+  },
+  "cuet-knowledge-tradition": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Knowledge Tradition",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-knowledge-tradition/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 423592,
+      "sha256": "43068a21c295ce635303cc4fbb46b687c8ffbe1b8a8f6b1b22cfcb91f8b2e69b"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-knowledge-tradition/hi/part-01.json",
+      "count": 5000,
+      "bytes": 452112,
+      "sha256": "eca34ad83876724e6e99953d5c1b916a92b931affc9aa49896b3766c29a92727"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-knowledge-tradition/en/part-01.json",
+      "count": 5000,
+      "bytes": 419820,
+      "sha256": "20edcfb49d60b736520d3eba4bfc24df6af2e4cc439e4e3d8554ff898a27fdeb"
+     }
+    ]
+   }
+  },
+  "cuet-mass-media": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Mass Media",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-mass-media/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 392796,
+      "sha256": "cb08b764dc73d0f14dd5e4ad22ce7d3969db4a059f60b710ffe5af73b9200807"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-mass-media/hi/part-01.json",
+      "count": 5000,
+      "bytes": 421544,
+      "sha256": "58ebd9dffb4dc63f788ef8987e35d058d0fe4b0e672f4304734f2b225a002001"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-mass-media/en/part-01.json",
+      "count": 5000,
+      "bytes": 388972,
+      "sha256": "02aa5134e5106b57f4d0ec682d13288532cda935900c584ef7a5f650fe7adfd2"
+     }
+    ]
+   }
+  },
+  "cuet-mathematics": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Mathematics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-mathematics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 455112,
+      "sha256": "068604285acfab9bfe7cfde8501a6d16626031ffe849be113475217c88fb88af"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-mathematics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 478188,
+      "sha256": "d9e77fffd638febdf8716e74711ac02df9cdc34bff317a1df6691c3a92762137"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-mathematics/en/part-01.json",
+      "count": 5000,
+      "bytes": 452580,
+      "sha256": "d2dc5e86e7cad13123c5e93224e9d388c72fb7cc4d56b82d323523e81148dc70"
+     }
+    ]
+   }
+  },
+  "cuet-performing-arts": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Performing Arts",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-performing-arts/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 334648,
+      "sha256": "6e4f25dfa26d31dbd00cc99bf39efbd27f3e137a23ea5113ee159ccd6831b81a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-performing-arts/hi/part-01.json",
+      "count": 5000,
+      "bytes": 359900,
+      "sha256": "f40c7a925d8e72dc608089aa6b90fefe21a56eeae94460a2285ae5ac94950b26"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-performing-arts/en/part-01.json",
+      "count": 5000,
+      "bytes": 330780,
+      "sha256": "9e5a573ddd56ba150f2812a074f92abc08a3696cb07f8d6de1ef88a1e6ab5bd4"
+     }
+    ]
+   }
+  },
+  "cuet-physical-education": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Physical Education",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-physical-education/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 403976,
+      "sha256": "4771581563c415968a9fbf1b0d80e4701081f1712ebc6ff2ea4c687a6ec3ae97"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-physical-education/hi/part-01.json",
+      "count": 5000,
+      "bytes": 434456,
+      "sha256": "13ccabeafc15cffc77f46fb5d7033bb14532c5af3c78a50d017a644fc44d7556"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-physical-education/en/part-01.json",
+      "count": 5000,
+      "bytes": 400096,
+      "sha256": "ddf1d7825db74f35ccf3435b2b54454d3f27c26ed0379375bd79784b401c6399"
+     }
+    ]
+   }
+  },
+  "cuet-physics": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Physics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-physics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 497024,
+      "sha256": "c4efe2d1d68fab00a1f95231b47b83db90a403216a8f7e8f449188962fb63e48"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-physics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 522196,
+      "sha256": "80ad651ddf1aff1973487a92bfd15e0f8d98110b474c4a2930517548a531919b"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-physics/en/part-01.json",
+      "count": 5000,
+      "bytes": 494116,
+      "sha256": "aaa9703abb59f6007ce9d35fdbdd62f4187d08d2e161ddfdb052939c02faa320"
+     }
+    ]
+   }
+  },
+  "cuet-political-science": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Political Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-political-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 569888,
+      "sha256": "3fc228de7950fb4783bb4a7ab91ee6767e54bee087d7cc3691754265019935e8"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-political-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 592040,
+      "sha256": "a290558b3a9c09b82164c1e1b89c2e0e85cde0991aa6381e623aa084c35c3711"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-political-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 567340,
+      "sha256": "9d885fae7df09ae8a8a4c809602e0935a8d13caacb41df7962720c2874dc6278"
+     }
+    ]
+   }
+  },
+  "cuet-psychology": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Psychology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-psychology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 524900,
+      "sha256": "ba09e9ec5632fa8d5513b912e19f1b65d686b79bd0650b0a1b001540f4bb9edf"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-psychology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 546760,
+      "sha256": "6163f4c7bbabb02092b40fb30547bbf4043db0acefce754a9156142e07ac3f1b"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-psychology/en/part-01.json",
+      "count": 5000,
+      "bytes": 522252,
+      "sha256": "a25593643d502a4e51747dbdb70098f6e5557a5211bac70420aeffb62f34412d"
+     }
+    ]
+   }
+  },
+  "cuet-sanskrit": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Sanskrit",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-sanskrit/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 305276,
+      "sha256": "b49f4c631d5a0a527b0b8c2ddca4f184bcdec9f6fb7e6c7360565091654b69b7"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-sanskrit/hi/part-01.json",
+      "count": 5000,
+      "bytes": 328064,
+      "sha256": "07ab7db378673e1a8874ef94ac6c44bab42ebaf6d1eb5b7271767e10112bb369"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-sanskrit/en/part-01.json",
+      "count": 5000,
+      "bytes": 301464,
+      "sha256": "835b565a348d3b2a7ed41ef7bc08061f7bbe1c8cfa0d89b270ef51edbbd7dd70"
+     }
+    ]
+   }
+  },
+  "cuet-sociology": {
+   "course": "cuet",
+   "courseName": "CUET UG",
+   "courses": [
+    "cuet"
+   ],
+   "subject": "Sociology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuet-sociology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 535480,
+      "sha256": "ec9610b068f3e22e7ea9445bf837f417301684c9b2e783c6dcff7d3797b84f22"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuet-sociology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 557568,
+      "sha256": "b1e09b862e89bf61644560e697f0f570c4880e4fdc7519227ad252e8a38ba888"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuet-sociology/en/part-01.json",
+      "count": 5000,
+      "bytes": 533312,
+      "sha256": "cc8e4713183d819e7e1c9225f018ebcf492846aa93e33e44c54ea8e22eb663d7"
+     }
+    ]
+   }
+  },
+  "cuetpg-english": {
+   "course": "cuetpg",
+   "courseName": "CUET PG",
+   "courses": [
+    "cuetpg"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuetpg-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 285436,
+      "sha256": "1a32aaf0494532f7520a0e920d43ffcd6285213581342b93bfd71a6fcda59fc3"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuetpg-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 308400,
+      "sha256": "88e9908a583581aaa281930092f2da165007f1cbbb33f1d333444c1144fb2e11"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuetpg-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 282064,
+      "sha256": "f10453c1e58ad843b03538cd1e89c5162103376aea9664da3aca637e7f39be59"
+     }
+    ]
+   }
+  },
+  "cuetpg-gk": {
+   "course": "cuetpg",
+   "courseName": "CUET PG",
+   "courses": [
+    "cuetpg"
+   ],
+   "subject": "GK",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuetpg-gk/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 314984,
+      "sha256": "1294b09fadee994e031501bd8e26392a0f272a5a8d470654cd3abe40450bc981"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuetpg-gk/hi/part-01.json",
+      "count": 5000,
+      "bytes": 339612,
+      "sha256": "08c90166d6990395f92731f9a594bb1e3b55a60fbda9cccf869ce1ccaa44869a"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuetpg-gk/en/part-01.json",
+      "count": 5000,
+      "bytes": 312852,
+      "sha256": "c1a2513e5e3a3a6fec3a8450c5ed52f63de90b75b68bade998872d190738fe80"
+     }
+    ]
+   }
+  },
+  "cuetpg-hindi": {
+   "course": "cuetpg",
+   "courseName": "CUET PG",
+   "courses": [
+    "cuetpg"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuetpg-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 323884,
+      "sha256": "6ec9809eff8137fa51633391a690fa7549b53dc3ae75e334283eab159af76114"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuetpg-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 333560,
+      "sha256": "82ea3538f79f653d6396e7dc2b6bf4cdf6a11b8a8d863a15443aa071c773c7c8"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuetpg-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 321360,
+      "sha256": "4917db7461682a9ce471da28c9879d1fdc5886675d9bbe9e0325d03876e912da"
+     }
+    ]
+   }
+  },
+  "cuetpg-legal-reasoning": {
+   "course": "cuetpg",
+   "courseName": "CUET PG",
+   "courses": [
+    "cuetpg"
+   ],
+   "subject": "Legal Reasoning",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuetpg-legal-reasoning/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 299052,
+      "sha256": "1a57db2251b7e3490a17e0f09885f342b17f73e804fec5f67df042907c4e947c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuetpg-legal-reasoning/hi/part-01.json",
+      "count": 5000,
+      "bytes": 318856,
+      "sha256": "ab9fd6d42d56be250a40f66c24d7c1d82f0816a5c5ce796a24da7bb1278eeba4"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuetpg-legal-reasoning/en/part-01.json",
+      "count": 5000,
+      "bytes": 297240,
+      "sha256": "8416ad9119bbe8f1909e863ac901040850dea017bb40e7a7d5516738fc0098eb"
+     }
+    ]
+   }
+  },
+  "cuetpg-logical-reasoning": {
+   "course": "cuetpg",
+   "courseName": "CUET PG",
+   "courses": [
+    "cuetpg"
+   ],
+   "subject": "Logical Reasoning",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/cuetpg-logical-reasoning/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 196800,
+      "sha256": "f87481e6c13ff5292706f1b5f270c340eb5b69d9d5ce8aee85120804daace5cb"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/cuetpg-logical-reasoning/hi/part-01.json",
+      "count": 5000,
+      "bytes": 203732,
+      "sha256": "0c49806b95121ba77be2e5c380468d9452b98594f36fe08681c8887a13671e6a"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/cuetpg-logical-reasoning/en/part-01.json",
+      "count": 5000,
+      "bytes": 201632,
+      "sha256": "77ccc52b849e0538bfb8e742d397140e4881d2071064b7a3913279480d7109cc"
+     }
+    ]
+   }
+  },
+  "defence-biology": {
+   "course": "defence",
+   "courseName": "Defence",
+   "courses": [
+    "defence"
+   ],
+   "subject": "Biology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/defence-biology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 631672,
+      "sha256": "1f3c86567976f4b557420062a4968e0da14498824bc117ca9661f9e5c0045b5d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/defence-biology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 656304,
+      "sha256": "6bd231a578d72e16674c2cec9f734f7a417b2f8cae289bb3b4040dd2a1c3fd83"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/defence-biology/en/part-01.json",
+      "count": 5000,
+      "bytes": 628820,
+      "sha256": "32ea2887c10d530c1ef208acf00682db82a7b320fdd8e9044578ff2dbb7513e0"
+     }
+    ]
+   }
+  },
+  "defence-chemistry": {
+   "course": "defence",
+   "courseName": "Defence",
+   "courses": [
+    "defence"
+   ],
+   "subject": "Chemistry",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/defence-chemistry/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 448020,
+      "sha256": "bb7090fdf79a6ecc1b9471fd706c43fd1d6789fbc6098853499dfc4d852b399e"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/defence-chemistry/hi/part-01.json",
+      "count": 5000,
+      "bytes": 478968,
+      "sha256": "4125d1296072a868e1e0f3e07f5f18e70c24219715645a5d6af4fa6e51c03c7b"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/defence-chemistry/en/part-01.json",
+      "count": 5000,
+      "bytes": 444328,
+      "sha256": "8ee173c751f63f792f9729075b6577dcb7030259caeb8b424d8b5a154b8fc482"
+     }
+    ]
+   }
+  },
+  "defence-english": {
+   "course": "defence",
+   "courseName": "Defence",
+   "courses": [
+    "defence"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/defence-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 336804,
+      "sha256": "a6529e241e6235e1fc3807a0346a463acecc3e0cb9f529abe7826ac9ff0a1448"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/defence-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 359456,
+      "sha256": "836fedc7255df2b4b05fa863936673f986c8155dbe0fe5d4d48072956caf07af"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/defence-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 333012,
+      "sha256": "fff5c09cbf5d0abc19a855a4b25c29e165b3901a134921fa9f9e279f84934acf"
+     }
+    ]
+   }
+  },
+  "defence-geography": {
+   "course": "defence",
+   "courseName": "Defence",
+   "courses": [
+    "defence"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/defence-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 552032,
+      "sha256": "f9c96135b922bba572ea2288c74b0917c7ca98692ab426e23b1ac00a05906416"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/defence-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 575976,
+      "sha256": "f760af12d8aa099a46d98c2c9ad1dff021b523a4c68906e84973b575beaf5856"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/defence-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 549528,
+      "sha256": "f3d42fe25390f8cb226c797999bfa577e87b9292a521a09a877cab6b9fa5a6e6"
+     }
+    ]
+   }
+  },
+  "defence-hindi": {
+   "course": "defence",
+   "courseName": "Defence",
+   "courses": [
+    "defence"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/defence-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 308300,
+      "sha256": "b528579e77156b9b0da9ddab637fdac9af0f9b6098e52e97be62e3ca4004f94c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/defence-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 319872,
+      "sha256": "fbf4188846e41eeeadeabc7c3867518cd64c1d842fd2ffaea900a31b19f2c170"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/defence-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 305620,
+      "sha256": "c34f320688e2b67bb743dd647e970bc7e83af23f1a9474351f89a61a00c7355e"
+     }
+    ]
+   }
+  },
+  "defence-history": {
+   "course": "defence",
+   "courseName": "Defence",
+   "courses": [
+    "defence"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/defence-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 336700,
+      "sha256": "4135a80b3c24b4939941f69a6701cfeddcd16e3e9b1c96c7f8dc30a978a25eb4"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/defence-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 360108,
+      "sha256": "ca9b07ddb698a913eed5cb429bb0ca760e0c7c3a30cd0b75be4a66dadb6ea4fb"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/defence-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 335852,
+      "sha256": "6991837d29af702f4452645e474de839cf509af19385a8a99cdbf3bb3864be40"
+     }
+    ]
+   }
+  },
+  "defence-maths": {
+   "course": "defence",
+   "courseName": "Defence",
+   "courses": [
+    "defence"
+   ],
+   "subject": "Maths",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/defence-maths/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 217856,
+      "sha256": "f4330a1e9d127e4ffc94ead627e932a0945e95c8faf8d0407981b1b898054f85"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/defence-maths/hi/part-01.json",
+      "count": 5000,
+      "bytes": 200240,
+      "sha256": "c92109d5966c2cd8264072f5b67f6a26d15eee23fbc2b2f5e32410fc29466425"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/defence-maths/en/part-01.json",
+      "count": 5000,
+      "bytes": 193384,
+      "sha256": "8c6169d5634bfa5d78d8eff0987fb3a177f816607e1a138d7a169117309440e5"
+     }
+    ]
+   }
+  },
+  "defence-physics": {
+   "course": "defence",
+   "courseName": "Defence",
+   "courses": [
+    "defence"
+   ],
+   "subject": "Physics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/defence-physics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 444900,
+      "sha256": "6638b8a05ad835cb18a1f20c2c59de52b9ae40bd294d4cd922aaab3897969a8c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/defence-physics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 475064,
+      "sha256": "7fef1c3a0b3bec4a4086e3dc01bca6ca2893f0736383366877f802460fbd14bc"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/defence-physics/en/part-01.json",
+      "count": 5000,
+      "bytes": 441396,
+      "sha256": "276f6e5fcd9818e04ea02e5a321f6b2a64123d933a1b107a62a2524e77644e63"
+     }
+    ]
+   }
+  },
+  "defence-polity": {
+   "course": "defence",
+   "courseName": "Defence",
+   "courses": [
+    "defence"
+   ],
+   "subject": "Polity",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/defence-polity/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 569372,
+      "sha256": "5d2136862baf5eb52f9aaa4135b33c81ddbad77fbaaf45f8ee94a1dc67d60707"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/defence-polity/hi/part-01.json",
+      "count": 5000,
+      "bytes": 594476,
+      "sha256": "04a517988e9b8ee8d9227b194f57ee8628cdd6b5231cefec57d4c569c824fcd5"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/defence-polity/en/part-01.json",
+      "count": 5000,
+      "bytes": 566116,
+      "sha256": "283a8faa89d8618913247c5b62ad81192aceccfb73a647af3be10f92f1af9a8d"
+     }
+    ]
+   }
+  },
+  "hindi-advanced": {
+   "course": "mba",
+   "courseName": "MBA",
+   "courses": [
+    "mba",
+    "llb"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/hindi-advanced/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 344328,
+      "sha256": "44c2f553b5d1112e7cb18253b530b8672441a13b201be49490373456394c5e91"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/hindi-advanced/hi/part-01.json",
+      "count": 5000,
+      "bytes": 354208,
+      "sha256": "b185a7c1b4604a2b3b8b2edbeebc439ab046cd7b8e3bb587eabe2f8b7df18811"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/hindi-advanced/en/part-01.json",
+      "count": 5000,
+      "bytes": 341272,
+      "sha256": "69db0a3ae460a5752fb7558e8c5a34b775b7af273a4b942822a567c5bab2cbf4"
+     }
+    ]
+   }
+  },
+  "jee-chemistry": {
+   "course": "jee",
+   "courseName": "JEE",
+   "courses": [
+    "jee"
+   ],
+   "subject": "Chemistry",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/jee-chemistry/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 403960,
+      "sha256": "45d0ccf8982e7c857426a52a52f1d154d36ef8366dd37d01ab11b2c27444a5c6"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/jee-chemistry/hi/part-01.json",
+      "count": 5000,
+      "bytes": 422060,
+      "sha256": "c727477c7b357479cd57aa7eaefea6862c2117268c459b012d1fd56a4adfdfbc"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/jee-chemistry/en/part-01.json",
+      "count": 5000,
+      "bytes": 401092,
+      "sha256": "e66953b9c0f8abb89e2cfbb31b8e8293b3175e0fde954aedb99da9a21edb81ba"
+     }
+    ]
+   }
+  },
+  "jee-maths": {
+   "course": "jee",
+   "courseName": "JEE",
+   "courses": [
+    "jee"
+   ],
+   "subject": "Maths",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/jee-maths/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 219992,
+      "sha256": "bcc4ed144591872be372c58e003d1e43e6dbbcaa72bb963aa5446e5d4b60d431"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/jee-maths/hi/part-01.json",
+      "count": 5000,
+      "bytes": 232968,
+      "sha256": "dc03ad6a1d88c32a931ed4335ab52b0b45956a118c374941cddf4daaf9c7054e"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/jee-maths/en/part-01.json",
+      "count": 5000,
+      "bytes": 222996,
+      "sha256": "020df4101f0ffb41a8ab42a72c8318b686f177561f41fe8533de45c7cdc85c57"
+     }
+    ]
+   }
+  },
+  "jee-physics": {
+   "course": "jee",
+   "courseName": "JEE",
+   "courses": [
+    "jee"
+   ],
+   "subject": "Physics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/jee-physics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 217904,
+      "sha256": "f3ef598243cabe3bdde201b29efca17b13282b60e9ea84d10377a01d88ae60b6"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/jee-physics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 219068,
+      "sha256": "92b8c2cb7f84218554fb8a70be6b8253356a438a1a47a23191647091dc773b24"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/jee-physics/en/part-01.json",
+      "count": 5000,
+      "bytes": 214900,
+      "sha256": "62fa17eb6fd54fd25e4ecb044cef52dd0dbb0eef2e63c761362394f354264aab"
+     }
+    ]
+   }
+  },
+  "llb-english": {
+   "course": "llb",
+   "courseName": "LLB / CLAT",
+   "courses": [
+    "llb"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/llb-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 349392,
+      "sha256": "dbfdac06c81c22fb7c761f10b662df1b63e0ded53f72fec31fde523bc8806612"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/llb-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 371816,
+      "sha256": "46352996da90359cce5d0196c3472489e0997e1db0c5414ead4cefdffe5dfba7"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/llb-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 345068,
+      "sha256": "46f2010e6ef795daa12c7c1bb8e522b99736696389fe3ca2ec11e96f86e498a4"
+     }
+    ]
+   }
+  },
+  "llb-gk-and-current-affairs": {
+   "course": "llb",
+   "courseName": "LLB / CLAT",
+   "courses": [
+    "llb"
+   ],
+   "subject": "GK and Current Affairs",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/llb-gk-and-current-affairs/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 369164,
+      "sha256": "957dd6a8bb95f755c6fe449604e5f0fa603131b0c69ebae424d353eb008047ea"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/llb-gk-and-current-affairs/hi/part-01.json",
+      "count": 5000,
+      "bytes": 389400,
+      "sha256": "bf100cddcf291eda06606dff1eb80a39ba6bfa9e4b478cd2194d17d05c57aa7c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/llb-gk-and-current-affairs/en/part-01.json",
+      "count": 5000,
+      "bytes": 367032,
+      "sha256": "b33f0e8cba0b242c66bbc1e8dbb88ae2874529180a3c8cec6186533c611bd305"
+     }
+    ]
+   }
+  },
+  "llb-legal-reasoning": {
+   "course": "llb",
+   "courseName": "LLB / CLAT",
+   "courses": [
+    "llb"
+   ],
+   "subject": "Legal Reasoning",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/llb-legal-reasoning/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 285024,
+      "sha256": "e5fbd97443e0b78fac76a50cae0b1dc5bb26725f458842b8e4544e5292bbee61"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/llb-legal-reasoning/hi/part-01.json",
+      "count": 5000,
+      "bytes": 308620,
+      "sha256": "f780448f37f084e2ef8b4d36f0d939c727bfe9e6431f58bcf811b6d055e6ec57"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/llb-legal-reasoning/en/part-01.json",
+      "count": 5000,
+      "bytes": 283052,
+      "sha256": "1159c0a0af577c5b3a510943549048debddbf0e8426c88ae4cefdb777fbf5135"
+     }
+    ]
+   }
+  },
+  "llb-logical-reasoning": {
+   "course": "llb",
+   "courseName": "LLB / CLAT",
+   "courses": [
+    "llb"
+   ],
+   "subject": "Logical Reasoning",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/llb-logical-reasoning/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 205116,
+      "sha256": "7167a5d97a39c4050a590397fe3cbf7b801063e88d1bfe99c41528b936ea7d9e"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/llb-logical-reasoning/hi/part-01.json",
+      "count": 5000,
+      "bytes": 215396,
+      "sha256": "f828167b6cb25dc74eedb7ad1be0f8cca75cc987e109a87d2e240d98c776440b"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/llb-logical-reasoning/en/part-01.json",
+      "count": 5000,
+      "bytes": 209968,
+      "sha256": "d9ceaf9082fab1fb663780213aa171b563de588f319e1eed2309e871aac24e4c"
+     }
+    ]
+   }
+  },
+  "llb-quant": {
+   "course": "llb",
+   "courseName": "LLB / CLAT",
+   "courses": [
+    "llb"
+   ],
+   "subject": "Quant",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/llb-quant/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 219868,
+      "sha256": "9b46e6feb87d18887c25893b65062feca382aaad5b9283afb0b5a0a016719c48"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/llb-quant/hi/part-01.json",
+      "count": 5000,
+      "bytes": 201896,
+      "sha256": "89414b9fd87d1fad18a47d962ca54b409024034d473246163462dd1f3e99f531"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/llb-quant/en/part-01.json",
+      "count": 5000,
+      "bytes": 195260,
+      "sha256": "82246f8c712660d97b16d04fd3dc1155902afb12171b9f409ec1f929c56e9d8b"
+     }
+    ]
+   }
+  },
+  "mba-di-and-lr": {
+   "course": "mba",
+   "courseName": "MBA",
+   "courses": [
+    "mba"
+   ],
+   "subject": "DI and LR",
+   "questionCount": 5006,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/mba-di-and-lr/hinglish/part-01.json",
+      "count": 5006,
+      "bytes": 153452,
+      "sha256": "d4bebced6513c96f353545bdd048cac596244257ec749b34da404818ceff636c"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/mba-di-and-lr/hi/part-01.json",
+      "count": 5006,
+      "bytes": 269456,
+      "sha256": "12e824b4f30dbec725d514300f0671c6cedd278c5e5e5692d855dade49a761e4"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/mba-di-and-lr/en/part-01.json",
+      "count": 5006,
+      "bytes": 153816,
+      "sha256": "e93981c707b4c107c23cd589f300e6cda9af86ac87f2e172145726ec90d07f0f"
+     }
+    ]
+   }
+  },
+  "mba-gk": {
+   "course": "mba",
+   "courseName": "MBA",
+   "courses": [
+    "mba"
+   ],
+   "subject": "GK",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/mba-gk/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 279896,
+      "sha256": "aeceb4ad45f2149a9695a20597f41ed208faf1e459ece692f44927552c874c49"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/mba-gk/hi/part-01.json",
+      "count": 5000,
+      "bytes": 302772,
+      "sha256": "d5c5e94b8a5777690a6d42a098ddbcb640e288538ea331c811fd758f39ebc71d"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/mba-gk/en/part-01.json",
+      "count": 5000,
+      "bytes": 277924,
+      "sha256": "b95277a21c8814484521a7146b1687644c5d170b5059364e3f39113b3d4b2860"
+     }
+    ]
+   }
+  },
+  "mba-quant": {
+   "course": "mba",
+   "courseName": "MBA",
+   "courses": [
+    "mba"
+   ],
+   "subject": "Quant",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/mba-quant/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 219908,
+      "sha256": "3496aa0f5256c948a1a8b48942f70f03ef87c735b224d7da9b86ec3a94371946"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/mba-quant/hi/part-01.json",
+      "count": 5000,
+      "bytes": 202428,
+      "sha256": "df3b24b03e26e45662179ca9ab2c839aba0071a9be631dda4fd4c47a76c96bdf"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/mba-quant/en/part-01.json",
+      "count": 5000,
+      "bytes": 195208,
+      "sha256": "66dcae8aeae60665ff9a2a0c3f21f46297051467bef9363dff5b716e48af7be3"
+     }
+    ]
+   }
+  },
+  "mba-verbal-ability": {
+   "course": "mba",
+   "courseName": "MBA",
+   "courses": [
+    "mba"
+   ],
+   "subject": "Verbal Ability",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/mba-verbal-ability/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 336916,
+      "sha256": "e93d5d9542a5af6a8e5483f16e5dc016b72ad9a37ec22416bba3bf23474ebc4a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/mba-verbal-ability/hi/part-01.json",
+      "count": 5000,
+      "bytes": 360024,
+      "sha256": "5702f262757291cb42290c6efe265d0e621bbfd1fa64e21d1e99dede2744dea4"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/mba-verbal-ability/en/part-01.json",
+      "count": 5000,
+      "bytes": 332456,
+      "sha256": "30cdaa37dba7415d6a26b295ba189b379105a1723414c7ffc8bbdfe5d404fe17"
+     }
+    ]
+   }
+  },
+  "neet-biology": {
+   "course": "neet",
+   "courseName": "NEET",
+   "courses": [
+    "neet"
+   ],
+   "subject": "Biology",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/neet-biology/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 522092,
+      "sha256": "6673b5d6f3e304305847a6947aca3f7e2b788b834c5efe2a5c9a9943d13a3f86"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/neet-biology/hi/part-01.json",
+      "count": 5000,
+      "bytes": 545680,
+      "sha256": "7d8daae9cb31c67aef9120547e0c2fb012958e08b1963fa0757690885f2a9dd6"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/neet-biology/en/part-01.json",
+      "count": 5000,
+      "bytes": 516392,
+      "sha256": "7d1f47d0016402e41738d5cf31492fa4e0cc85ccf8a5b2dd89e580a3c494b2ee"
+     }
+    ]
+   }
+  },
+  "neet-chemistry": {
+   "course": "neet",
+   "courseName": "NEET",
+   "courses": [
+    "neet"
+   ],
+   "subject": "Chemistry",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/neet-chemistry/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 521132,
+      "sha256": "03a5c19936a688c173c2c6d94dfe953e45fc0c4a651716789207c2f4c8d01bc1"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/neet-chemistry/hi/part-01.json",
+      "count": 5000,
+      "bytes": 549744,
+      "sha256": "b33be9959303738dfe583507c230755332414704125ffd7ec9b1c7c6676bf243"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/neet-chemistry/en/part-01.json",
+      "count": 5000,
+      "bytes": 517964,
+      "sha256": "260bf66bf357c3097f6172505fc6632ff1b9b1379f4c036a44d9ee759d393a53"
+     }
+    ]
+   }
+  },
+  "neet-physics": {
+   "course": "neet",
+   "courseName": "NEET",
+   "courses": [
+    "neet"
+   ],
+   "subject": "Physics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/neet-physics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 327756,
+      "sha256": "4f2e25580d862c258f28c7c333e930aebe89310a8467f41241684d07e99d21eb"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/neet-physics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 350604,
+      "sha256": "eca3593a4db987f9b6a92f810929fb4a93d6c6905b982925892f867220baed50"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/neet-physics/en/part-01.json",
+      "count": 5000,
+      "bytes": 331364,
+      "sha256": "bd8e0cfa6e14f63228231ff3c489d7c91821864b5f71b1d8a32dc22f7925e32e"
+     }
+    ]
+   }
+  },
+  "police-bihar-gk": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "Bihar GK",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-bihar-gk/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 278444,
+      "sha256": "c8ca1702e3eabee9b6c1b30b22b577a7b4cbd9823913cecfff20c26190485508"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-bihar-gk/hi/part-01.json",
+      "count": 5000,
+      "bytes": 300972,
+      "sha256": "4d3ab10fb09dd03199f58fdd1757f38722882b52d591e76463293fdc6a30500d"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-bihar-gk/en/part-01.json",
+      "count": 5000,
+      "bytes": 275852,
+      "sha256": "d55eba54fcf46c006de48e532e4e71fec91c1b2261648f8f89c2dbaefdf18b0d"
+     }
+    ]
+   }
+  },
+  "police-current-affairs": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "Current Affairs",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-current-affairs/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 373148,
+      "sha256": "669acc95e886a6e119d17c417f3be262787a6860d7a7518b02365b6169778a28"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-current-affairs/hi/part-01.json",
+      "count": 5000,
+      "bytes": 399152,
+      "sha256": "45422ad0c8c581bc18e68ac326fad75f30f519525a0f3d7776abb360c0bf4d92"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-current-affairs/en/part-01.json",
+      "count": 5000,
+      "bytes": 370704,
+      "sha256": "0bf92adee4f9c5d2f37c8c2d3f8dd18e5ae414aec880236f84fdbdcfd3a5c170"
+     }
+    ]
+   }
+  },
+  "police-english": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 324032,
+      "sha256": "191e4d4828320867294134b87bdf93379ac3bcc66c3f140a89c06dde8e7aa17d"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 347984,
+      "sha256": "421e1f0c0a4b5c7547d8aa58ff41bdb12b8c176cdc3b9fa5d441ea766be2ac53"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 320172,
+      "sha256": "a0b5b5f8590389e35c46da24ed2104776ff9af924de4421a7fd157a0c43ecdd4"
+     }
+    ]
+   }
+  },
+  "police-geography": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 555724,
+      "sha256": "833585622eda2656e508c3d6cbde2001faf6ce5049461cc410e8f718bb1ab916"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 578988,
+      "sha256": "6186f6f8c5d6fec7ba86f904537494c2f7b61336cc3342f66de2dd46bcbfc3d5"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 553112,
+      "sha256": "052f25f431dce77e3f3929c217140edec177b141c14a1ebda6164fbf59a47c59"
+     }
+    ]
+   }
+  },
+  "police-gk": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "GK",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-gk/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 342904,
+      "sha256": "2f052bd4a84c5b734dfd85e5e66b5e5da66dfac92710793554a8a3be1179c814"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-gk/hi/part-01.json",
+      "count": 5000,
+      "bytes": 363956,
+      "sha256": "b245b0006f00236b94840197f34a6b9afe1bed28cb8549af82cb4aeb84b2ccb8"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-gk/en/part-01.json",
+      "count": 5000,
+      "bytes": 340648,
+      "sha256": "c67ccde9be0b15e643e46b435f0047a17c3790dc9e85eaa192eea8f02293bca9"
+     }
+    ]
+   }
+  },
+  "police-hindi": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 290120,
+      "sha256": "cdd90a73254625e85e9b6f7c8a29335cb820d12d533fe9656cdc0c95c8569dad"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 300532,
+      "sha256": "3a66aa95ea7fec858185aaaf8ee44d3662ae76da84df0e0465a3a21ecbac89f2"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 288064,
+      "sha256": "0b5d7ed20ad105f7d7375c7ff6b928871289f8e0def6e9f1d2da12d860ac167a"
+     }
+    ]
+   }
+  },
+  "police-history": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 311188,
+      "sha256": "5456acfc10646c11a33a9c7c5171939573f7b33b2caafdc5f0098c746774639a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 334112,
+      "sha256": "e771bf828a6bb40a38c9de545e4a25f0ed4bdf59f0ea71784d97b83390e3cf96"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 309076,
+      "sha256": "b692769e6879e4c06f54f44252430da22bebdb104e9342acb4c67d22c2be014a"
+     }
+    ]
+   }
+  },
+  "police-maths": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "Maths",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-maths/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 214452,
+      "sha256": "f2495733476333d1f94d037f6da70a80c8f11907192a3a62cd927d750d7b3a89"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-maths/hi/part-01.json",
+      "count": 5000,
+      "bytes": 197508,
+      "sha256": "deb4471fa63ac86d4f1a34c14a9ce6ce62a226776956ce47df4ce131a24188c1"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-maths/en/part-01.json",
+      "count": 5000,
+      "bytes": 190300,
+      "sha256": "00981552f698f7e241e5c373d0c04e50fc7a021bf0f04630f1cf9556f5dd7491"
+     }
+    ]
+   }
+  },
+  "police-polity": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "Polity",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-polity/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 572168,
+      "sha256": "8e75de6760daea2c24be622ae2844c12b75ab59d7b4fbc0f70dcc0787ec65874"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-polity/hi/part-01.json",
+      "count": 5000,
+      "bytes": 598020,
+      "sha256": "e5fc341276a06c1e8b41b83f44ff958103ff4e7b9a4259b55c3095e9daa34c2c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-polity/en/part-01.json",
+      "count": 5000,
+      "bytes": 569064,
+      "sha256": "fb17bd899c56ab7c9d317c57a92413bb3cc6a076df2528a1e3a68aa0b4e40034"
+     }
+    ]
+   }
+  },
+  "police-reasoning": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "Reasoning",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-reasoning/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 151256,
+      "sha256": "fdcc4217fdbde0826a35ee7de94fa6c60752533912eda540c8d05384f9db833a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-reasoning/hi/part-01.json",
+      "count": 5000,
+      "bytes": 163648,
+      "sha256": "7752a3403c2892ebaf6cdb37348960cf434dd6099429b68b4dc1f6b34fd58375"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-reasoning/en/part-01.json",
+      "count": 5000,
+      "bytes": 149584,
+      "sha256": "79ff722fc54f07297bfd7de170f31fb9228c8c8764f7941c05c8e1ed3bbc8822"
+     }
+    ]
+   }
+  },
+  "police-science": {
+   "course": "police",
+   "courseName": "Police / SI",
+   "courses": [
+    "police"
+   ],
+   "subject": "Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/police-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 630536,
+      "sha256": "97735689bc1bb29d2048312f24c014b146e98f5c5fe129d8077ffd49fea3f2c1"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/police-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 654808,
+      "sha256": "491015ef3602367bdb9feef3593cec5c33bbe06562027d4aedb10f78a0f713e0"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/police-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 628044,
+      "sha256": "9dda82f815da844c7593b61d8f18206d4177456e166f29e1a9940b53488ed26a"
+     }
+    ]
+   }
+  },
+  "railway-general-science": {
+   "course": "railway",
+   "courseName": "Railway",
+   "courses": [
+    "railway"
+   ],
+   "subject": "General Science",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/railway-general-science/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 612068,
+      "sha256": "fd0bb328ef5268d2fb4d7472b16ee216666cd992b427a1cd4851ae1c9b182bd3"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/railway-general-science/hi/part-01.json",
+      "count": 5000,
+      "bytes": 631988,
+      "sha256": "6ba6854b362ddfbdb5e73d44d6e366e311eac08e5b905f918d57f5201bceac2f"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/railway-general-science/en/part-01.json",
+      "count": 5000,
+      "bytes": 610784,
+      "sha256": "84f9b680697a39d957e9d9ed27c11e4927e538e593e1cd114f2ee9e4663bdfbd"
+     }
+    ]
+   }
+  },
+  "railway-gk": {
+   "course": "railway",
+   "courseName": "Railway",
+   "courses": [
+    "railway"
+   ],
+   "subject": "GK",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/railway-gk/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 406772,
+      "sha256": "3d7fe19f17f6048742bf0b303b4d6f47cecceeafc7d062e86f593d249c8457f0"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/railway-gk/hi/part-01.json",
+      "count": 5000,
+      "bytes": 430936,
+      "sha256": "8a80875ccb37a1fbfcaf32aca4cbf168a11495892c29c83b0c72280549cd6e96"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/railway-gk/en/part-01.json",
+      "count": 5000,
+      "bytes": 403956,
+      "sha256": "d424249176650c18c0c1faeb0ffe507ba73960cdb674d8bb5adf704d00fc55f9"
+     }
+    ]
+   }
+  },
+  "railway-maths": {
+   "course": "railway",
+   "courseName": "Railway",
+   "courses": [
+    "railway"
+   ],
+   "subject": "Maths",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/railway-maths/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 211196,
+      "sha256": "fde9b07eec910c24669c435effb7c8ed13d2e27858edfb0b86d674c1617581a5"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/railway-maths/hi/part-01.json",
+      "count": 5000,
+      "bytes": 195020,
+      "sha256": "d9dcce022c34f84d173a84d5a4799b896435b34331e44695bd5ab7723eeb6f93"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/railway-maths/en/part-01.json",
+      "count": 5000,
+      "bytes": 188772,
+      "sha256": "04ba8b9b4e96a2b571ba21c6a43f4dbcd7414b98a109ad49c583295dd4a05e5f"
+     }
+    ]
+   }
+  },
+  "railway-reasoning": {
+   "course": "railway",
+   "courseName": "Railway",
+   "courses": [
+    "railway"
+   ],
+   "subject": "Reasoning",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/railway-reasoning/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 153872,
+      "sha256": "6c566015c7831b540000e6584c6ff850ad692db75bb9e034defa4d2008144fed"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/railway-reasoning/hi/part-01.json",
+      "count": 5000,
+      "bytes": 171460,
+      "sha256": "346cbe75f71b9d903717420bd9100d63fdd65d64222eab4b2ced43f89426623f"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/railway-reasoning/en/part-01.json",
+      "count": 5000,
+      "bytes": 153848,
+      "sha256": "aa7ec2a12a51b70822a76f30b5b5c37dc50631061e3650b5e20da3daa6eeaf92"
+     }
+    ]
+   }
+  },
+  "ssc-cgl-english": {
+   "course": "ssc",
+   "courseName": "SSC",
+   "courses": [
+    "ssc"
+   ],
+   "subject": "English",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/ssc-cgl-english/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 310300,
+      "sha256": "b71b2fc1936b32e83a421704d14e5a5d9e994e5df1a6930bb092b66738c8fbd7"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/ssc-cgl-english/hi/part-01.json",
+      "count": 5000,
+      "bytes": 333280,
+      "sha256": "1e4ab88cff9044ee526cfd67146105db50d13228b9c3a6ee69b5d6c2eb98ffe0"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/ssc-cgl-english/en/part-01.json",
+      "count": 5000,
+      "bytes": 306512,
+      "sha256": "023b8a52e3e959732b4dc3135cda4b424021cda3fd1d207921928dea4fa074bd"
+     }
+    ]
+   }
+  },
+  "ssc-cgl-finance-and-economics": {
+   "course": "ssc",
+   "courseName": "SSC",
+   "courses": [
+    "ssc"
+   ],
+   "subject": "Finance and Economics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/ssc-cgl-finance-and-economics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 224340,
+      "sha256": "4f44bd257d745f571cc3ce960154f2edb41b381685a34e567394d1cc93805f27"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/ssc-cgl-finance-and-economics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 239716,
+      "sha256": "d301bbd11cf51262efa72b902b78f13feb5578d010a7a1a8b583e7a6f0e59db5"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/ssc-cgl-finance-and-economics/en/part-01.json",
+      "count": 5000,
+      "bytes": 226016,
+      "sha256": "b366266530f14e190c83ffb262e53476d7b40dab4eededb2814558b0ac4bc782"
+     }
+    ]
+   }
+  },
+  "ssc-cgl-gk": {
+   "course": "ssc",
+   "courseName": "SSC",
+   "courses": [
+    "ssc"
+   ],
+   "subject": "GK",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/ssc-cgl-gk/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 342464,
+      "sha256": "a8d1686137ec25675338ef2ae0d4ecede7ed8652fb6a803340a72d0ada66887e"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/ssc-cgl-gk/hi/part-01.json",
+      "count": 5000,
+      "bytes": 365500,
+      "sha256": "e0582504129ae03d8628b1d8cdf3c89cecd7c609e22cda706d16572b56d7d73f"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/ssc-cgl-gk/en/part-01.json",
+      "count": 5000,
+      "bytes": 339608,
+      "sha256": "a25689dd243044e48ff5f17fbcb02b3cb233d668eef521b8467bd3992aa62e46"
+     }
+    ]
+   }
+  },
+  "ssc-cgl-quant": {
+   "course": "ssc",
+   "courseName": "SSC",
+   "courses": [
+    "ssc"
+   ],
+   "subject": "Quant",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/ssc-cgl-quant/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 196500,
+      "sha256": "47ac07c56d89228783531720cadf8973839a7b36763fe6ae07d9f30fee5ccae8"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/ssc-cgl-quant/hi/part-01.json",
+      "count": 5000,
+      "bytes": 182716,
+      "sha256": "7f60268e37a875d5f92dbe842ad910c84345e0c975822fb4c1331acda2b54de6"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/ssc-cgl-quant/en/part-01.json",
+      "count": 5000,
+      "bytes": 176892,
+      "sha256": "45be82970ecfac1b8aa8e1c1da5df955ba21afc68377ef76a46acd5019786e10"
+     }
+    ]
+   }
+  },
+  "ssc-cgl-reasoning": {
+   "course": "ssc",
+   "courseName": "SSC",
+   "courses": [
+    "ssc"
+   ],
+   "subject": "Reasoning",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/ssc-cgl-reasoning/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 185052,
+      "sha256": "12d79dca3493af8dd9905874f354542fd44faca073811d03305d351b109e90f7"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/ssc-cgl-reasoning/hi/part-01.json",
+      "count": 5000,
+      "bytes": 181972,
+      "sha256": "818718df5c157ea0a72a7925d701c042fd2e789e464b8a337b933ee07112bfd7"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/ssc-cgl-reasoning/en/part-01.json",
+      "count": 5000,
+      "bytes": 172364,
+      "sha256": "b2c7bf8bbc2588b3fc6819e305858c3d5d8e686f8e70c6d44258584abb5e8ee2"
+     }
+    ]
+   }
+  },
+  "ssc-cgl-statistics": {
+   "course": "ssc",
+   "courseName": "SSC",
+   "courses": [
+    "ssc"
+   ],
+   "subject": "Statistics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/ssc-cgl-statistics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 203748,
+      "sha256": "c0e45806b478cac743ae3256f089bc2b229ecf372eddbf5d00fd1594a67918c2"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/ssc-cgl-statistics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 222664,
+      "sha256": "3d35e57f7e51e0ec62fa4079274e0f7000bb472ef1d62efb60f843e12f0ebc3c"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/ssc-cgl-statistics/en/part-01.json",
+      "count": 5000,
+      "bytes": 204800,
+      "sha256": "999e181c4a442334c4085196056caa2f2bca1f7807cf69b29787e2ce25d2b778"
+     }
+    ]
+   }
+  },
+  "ssc-computer-knowledge": {
+   "course": "ssc",
+   "courseName": "SSC",
+   "courses": [
+    "ssc"
+   ],
+   "subject": "Computer Knowledge",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/ssc-computer-knowledge/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 355328,
+      "sha256": "8ca8e7ffbaa5e5ac06198c1de35ffc8ebd6e87b5bd4f9ecfb1e5d10536eb1af0"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/ssc-computer-knowledge/hi/part-01.json",
+      "count": 5000,
+      "bytes": 373932,
+      "sha256": "89b7ac54dccf38ea3b693c41e473f46fe63d3bd998d8d296b25c606de9f34c8b"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/ssc-computer-knowledge/en/part-01.json",
+      "count": 5000,
+      "bytes": 357224,
+      "sha256": "b10a7bb50c4c536fe938ac32adc131dc97e477f7e30b2625e469b018dc258129"
+     }
+    ]
+   }
+  },
+  "ssc-hindi": {
+   "course": "ssc",
+   "courseName": "SSC",
+   "courses": [
+    "ssc"
+   ],
+   "subject": "Hindi",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/ssc-hindi/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 291632,
+      "sha256": "07834df8513f110eb0746a17598cb8add235d766af38323adb3c3954326c3665"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/ssc-hindi/hi/part-01.json",
+      "count": 5000,
+      "bytes": 301924,
+      "sha256": "88002d95817d8132e88bcd335c63070efb620fbaea396ec12cacface73b2f914"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/ssc-hindi/en/part-01.json",
+      "count": 5000,
+      "bytes": 288416,
+      "sha256": "351967f5641474b1bfbf8f79a3e50baedbe79ae0eb39036dd952931cf11542c7"
+     }
+    ]
+   }
+  },
+  "upsc-csat": {
+   "course": "upsc",
+   "courseName": "UPSC",
+   "courses": [
+    "upsc"
+   ],
+   "subject": "CSAT",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/upsc-csat/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 213380,
+      "sha256": "1259345cd1efa7cec6ddfe6662e59926dbfc992baa35d7e0611b037468d9b56a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/upsc-csat/hi/part-01.json",
+      "count": 5000,
+      "bytes": 204004,
+      "sha256": "21b1fccade4e91ef84b1f655d311e1b574bdd9f3d833f75fa5c26f8e8a8c15b9"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/upsc-csat/en/part-01.json",
+      "count": 5000,
+      "bytes": 195468,
+      "sha256": "b4803833bc5e6b1e412fa3b3a4d9f4ddcfe032755c125538824e6e4aa128d966"
+     }
+    ]
+   }
+  },
+  "upsc-current-affairs": {
+   "course": "upsc",
+   "courseName": "UPSC",
+   "courses": [
+    "upsc"
+   ],
+   "subject": "Current Affairs",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/upsc-current-affairs/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 397004,
+      "sha256": "f824e32001189012e3d379739eaa919758736fe47fa81291724972013957f9de"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/upsc-current-affairs/hi/part-01.json",
+      "count": 5000,
+      "bytes": 416788,
+      "sha256": "be0f225576da1ddb3e88eb884a9638a85df99a082919e35aeeb0ce5bc0be3150"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/upsc-current-affairs/en/part-01.json",
+      "count": 5000,
+      "bytes": 394392,
+      "sha256": "060ec004b28f57362e9efb57a5cbf356f27a2f0d889dcf9b0bde3a9db1b13a5e"
+     }
+    ]
+   }
+  },
+  "upsc-economics": {
+   "course": "upsc",
+   "courseName": "UPSC",
+   "courses": [
+    "upsc"
+   ],
+   "subject": "Economics",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/upsc-economics/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 469592,
+      "sha256": "263f4e0db8ecae59e615e3820af8060eec07f8ef757ebf6503f532d7f388bfc3"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/upsc-economics/hi/part-01.json",
+      "count": 5000,
+      "bytes": 491352,
+      "sha256": "29f1ad495920543c74d45b7d519b64ed5ac53cf2ad605242634048c2a3cc1e61"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/upsc-economics/en/part-01.json",
+      "count": 5000,
+      "bytes": 468008,
+      "sha256": "5ca10bbb04c0bb9a4baab9e6ec287dcd2149b27445b0efa036abec0fbe045cde"
+     }
+    ]
+   }
+  },
+  "upsc-environment": {
+   "course": "upsc",
+   "courseName": "UPSC",
+   "courses": [
+    "upsc"
+   ],
+   "subject": "Environment",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/upsc-environment/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 613360,
+      "sha256": "e3cfe6f1bee58cb81b36c12f10ab45528d96167506e1feee0d6c646982cdf16a"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/upsc-environment/hi/part-01.json",
+      "count": 5000,
+      "bytes": 635060,
+      "sha256": "67c081c94b6d74a4c194a9c037c40f78946dd3a9e4a055117a9fabb0a0e98fdb"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/upsc-environment/en/part-01.json",
+      "count": 5000,
+      "bytes": 611156,
+      "sha256": "d8037dd28b69cedc6bcececae9525ee351ac49a4803b251346fed64a2bd5aefb"
+     }
+    ]
+   }
+  },
+  "upsc-geography": {
+   "course": "upsc",
+   "courseName": "UPSC",
+   "courses": [
+    "upsc"
+   ],
+   "subject": "Geography",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/upsc-geography/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 531464,
+      "sha256": "4185b698eac92e730afde1cbf7b7f37caa415e83c262528bc2c8e819a6967180"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/upsc-geography/hi/part-01.json",
+      "count": 5000,
+      "bytes": 551340,
+      "sha256": "d30d89d0cad753037bafc3a3f8821a1410c3cee2059400ed6993d84a246e2cf3"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/upsc-geography/en/part-01.json",
+      "count": 5000,
+      "bytes": 529508,
+      "sha256": "9085e651c02c471d6928fcf7f5b96d3f6a0e03502b3782ebeb54b1bcca9e0b5c"
+     }
+    ]
+   }
+  },
+  "upsc-history": {
+   "course": "upsc",
+   "courseName": "UPSC",
+   "courses": [
+    "upsc"
+   ],
+   "subject": "History",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/upsc-history/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 548812,
+      "sha256": "883d6ff99e1df9afa7c51fa13d424f6ff227ebe41be4bc87abd20db311b22900"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/upsc-history/hi/part-01.json",
+      "count": 5000,
+      "bytes": 571240,
+      "sha256": "de87c6d662579024eb8efed6aef494d7a324028147fb2f7906eaf744f85ad99e"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/upsc-history/en/part-01.json",
+      "count": 5000,
+      "bytes": 546856,
+      "sha256": "08695912d2749894b77540c393578527b11d789596affa3303899f411c37ebb1"
+     }
+    ]
+   }
+  },
+  "upsc-polity": {
+   "course": "upsc",
+   "courseName": "UPSC",
+   "courses": [
+    "upsc"
+   ],
+   "subject": "Polity",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/upsc-polity/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 544000,
+      "sha256": "4190d6d3770bd3f61e581f0fe81ad26cc8857c03fdb4ea6cf180d6ad45cfbad9"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/upsc-polity/hi/part-01.json",
+      "count": 5000,
+      "bytes": 564640,
+      "sha256": "891f04fb82e4b05bc5d2c398d2d0a0b0d11c153ce388e1984a7fcdff3259caea"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/upsc-polity/en/part-01.json",
+      "count": 5000,
+      "bytes": 542432,
+      "sha256": "c3b76863f79a9b42b8e120eb351b0d02a8adac1dd699764e0edb7f429c5e847e"
+     }
+    ]
+   }
+  },
+  "upsc-science-and-tech": {
+   "course": "upsc",
+   "courseName": "UPSC",
+   "courses": [
+    "upsc"
+   ],
+   "subject": "Science and Tech",
+   "questionCount": 5000,
+   "languages": {
+    "hinglish": [
+     {
+      "path": "/bank/v2/upsc-science-and-tech/hinglish/part-01.json",
+      "count": 5000,
+      "bytes": 671568,
+      "sha256": "3cd8b6d0613aa80caa5c0a2e98ead8968cff8953026e6b7ef135465052486f91"
+     }
+    ],
+    "hi": [
+     {
+      "path": "/bank/v2/upsc-science-and-tech/hi/part-01.json",
+      "count": 5000,
+      "bytes": 689896,
+      "sha256": "f0902d8525d175b5ec831137db5a98d1205c70239be200b4a81bc31325b2dc9a"
+     }
+    ],
+    "en": [
+     {
+      "path": "/bank/v2/upsc-science-and-tech/en/part-01.json",
+      "count": 5000,
+      "bytes": 670176,
+      "sha256": "2cbdd4d85ea0aa63beec0e2c5bb558479d65664e124959d29025230f196586d1"
+     }
+    ]
+   }
+  }
+ }
+}
