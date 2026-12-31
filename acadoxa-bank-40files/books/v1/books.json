@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-31",
+  "books": [
+    { "id": "rays-book", "name": "RaysBook", "provider": "StudyRays", "count": null, "url": "https://books.streamfiles.eu.org/", "status": "working", "note": "Har subject ki books, online" },
+    { "id": "delta-books", "name": "Delta Books", "provider": "Deltaverse", "count": "149 titles", "url": "https://books.deltaverse.site/", "status": "working", "note": "Class-wise academic books" },
+    { "id": "eduhub", "name": "Eduhub", "provider": "Eduhub", "count": null, "url": "https://apex-library.lovable.app/", "status": "working", "note": "Class 9 se 12 ki e-books" },
+    { "id": "codexstudys-books", "name": "Codexstudys Books", "provider": "CodexStudys", "count": "1,50,000+ books", "url": "https://runx.codexstudy.us.ci/books/", "status": "working", "note": "26 category" },
+    { "id": "pinnacle-books", "name": "Pinnacle Books", "provider": "CodexStudys", "count": "25 books", "url": "https://runx.codexstudy.us.ci/pinnacle/", "status": "working", "note": "SSC, Railway, Police" },
+    { "id": "digital-books-test", "name": "Digital Books Test", "provider": "CodexStudys", "count": "200 books", "url": "https://runx.codexstudy.us.ci/pwbooktest/", "status": "working", "note": "Class-wise filter" },
+    { "id": "raysbook-live", "name": "RaysBook.live", "provider": "StudyRays", "count": null, "url": "https://RaysBook.live", "status": "working", "note": "JEE aur NEET material" },
+    { "id": "pw-nexus-books", "name": "PW Nexus Books", "provider": "PW Nexus", "count": null, "url": "https://pwbooks.pwnexus.eu.cc/books", "status": "working", "note": "Bookshelves, subject-wise" },
+    { "id": "study-panda", "name": "Study Panda", "provider": "Study Panda", "count": "2,699 PDFs", "url": "https://studypanda.live/books", "status": "working", "note": "Books library" },
+    { "id": "prepro-books", "name": "Prepro Books", "provider": "Prepro", "count": "435+ books", "url": "https://prepbooks.lovable.app/material", "status": "working", "note": "Material shelf" },
+    { "id": "ebooks", "name": "Ebooks", "provider": "Ebook Official", "count": null, "url": "https://ebooksofficial.vercel.app/", "status": "working", "note": "Class 10-12 NCERT, JEE-NEET" },
+    { "id": "rolexbooks", "name": "Rolexbooks", "provider": "Rolexcoderz", "count": null, "url": "https://rcxebook.netlify.app/", "status": "working", "note": "Class 9th, 10th e-books" },
+    { "id": "bison-books", "name": "Bison Books", "provider": "Study Bison", "count": null, "url": "https://elitebook.dpdns.org/", "status": "working", "note": "EliteBooks library" },
+    { "id": "koala-book", "name": "Koala Book", "provider": "Study Koala", "count": null, "url": "https://book-studykoala.vercel.app/", "status": "working", "note": "Library + search" },
+    { "id": "pikachu-books", "name": "Pikachu Books", "provider": "Pikachu", "count": null, "url": "https://pikachu-books.vercel.app/", "status": "working", "note": "Books library" },
+    { "id": "uv-study-books", "name": "UV Study Books", "provider": "UV Study", "count": null, "url": "https://uvstudyxbooks.netlify.app/", "status": "working", "note": "10, 11, 12, JEE, NEET" },
+    { "id": "ebook-official-next-topper", "name": "Ebook Official (Next Topper)", "provider": "Ebook Official", "count": null, "url": "https://ebookofficial.vercel.app/dashboard", "status": "login", "note": "Login ke baad dashboard" },
+    { "id": "bookie", "name": "Bookie", "provider": "Bookie", "count": null, "url": "https://www.bookiejee.cv/materials", "status": "login", "note": "Login ya guest ke baad" },
+    { "id": "pw-books", "name": "PW Books Library", "provider": "PWX", "count": null, "url": "https://pwxbooks.pages.dev/", "status": "dikkat", "note": "Abhi library khaali hai" },
+    { "id": "codexstudys-pw-books", "name": "Codexstudys PW Books", "provider": "CodexStudys", "count": null, "url": "https://runx.codexstudy.us.ci/pw/books/", "status": "dikkat", "note": "Key generate ke baad books" },
+    { "id": "eduvibe-books", "name": "Eduvibe Books", "provider": "Edu Vibe", "count": null, "url": "https://books.eduvibe.cc.cd/", "status": "dikkat", "note": "Data load nahi hota" },
+    { "id": "omegax-pw-books", "name": "Omegax PW Books", "provider": "Omegax", "count": null, "url": "https://omegax.in.net/pw-books/explore", "status": "dikkat", "note": "Abhi library khaali hai" }
+  ]
+}
